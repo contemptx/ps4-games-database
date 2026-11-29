@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-11-28",
-  "reference_fetched_at": "2026-11-28T03:32:54.878892+00:00",
+  "as_of": "2026-11-29",
+  "reference_fetched_at": "2026-11-29T03:34:21.546836+00:00",
   "policy": "IGDB reference identities with a PS4 or original PS VR release dated on or before the snapshot date. Main games, standalone expansions, ports, remakes, remasters and expanded games are included. Explicit edition parents and reviewed duplicate-ID aliases count once. DLC, updates, bundles, episodes, seasons, mods and forks are excluded. Future, undated and explicitly unreleased records are excluded; partial dates qualify only after the end of their stated period. This is a third-party reference, not Sony's official total. An unmatched ID is a candidate gap, not proof that a game is missing. Regional variants do not increase the unique-title count.",
   "summary": {
     "catalogue_unique_identities": 5360,
-    "reference_unique_games": 13322,
+    "reference_unique_games": 13325,
     "reference_matches": 4138,
-    "reference_gaps": 9184,
+    "reference_gaps": 9187,
     "matches_with_labelled_base": 3679,
     "local_ps4_or_psvr_reference": 4197,
     "local_without_ps4_reference": 1155,
@@ -49247,6 +49247,25 @@
       ],
       "first_ps4_release": "2025-05-20",
       "release_date_label": "May 20, 2025",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 395649,
+      "name": "Casual Sport Series: Boxing",
+      "url": "https://www.igdb.com/games/casual-sport-series-boxing",
+      "game_type": "main_game",
+      "reference_ids": [
+        395649
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-03-27",
+      "release_date_label": "Mar 27, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -166347,6 +166366,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 258535,
+      "name": "Nom Nom: Cozy Forest Café",
+      "url": "https://www.igdb.com/games/nom-nom-cozy-forest-cafe--1",
+      "game_type": "main_game",
+      "reference_ids": [
+        258535
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-07-16",
+      "release_date_label": "Jul 16, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 139575,
       "name": "Nongunz: Doppelganger Edition",
       "url": "https://www.igdb.com/games/nongunz-doppelganger-edition",
@@ -212016,6 +212054,25 @@
       ],
       "first_ps4_release": "2022-10-28",
       "release_date_label": "Oct 28, 2022",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 401441,
+      "name": "Silent Evil Dead Horror Syndrome",
+      "url": "https://www.igdb.com/games/silent-evil-dead-horror-syndrome",
+      "game_type": "main_game",
+      "reference_ids": [
+        401441
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-04-17",
+      "release_date_label": "Apr 17, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -288794,7 +288851,9 @@
       "reason": "No PS4/PS VR reference match; platform/conversion review needed",
       "url": "https://www.igdb.com/games/cool-boarders-3",
       "platforms": [
-        "PlayStation"
+        "PlayStation 3",
+        "PlayStation",
+        "PlayStation Portable"
       ],
       "listings": [
         "Cool Boarders 3"
@@ -291545,7 +291604,9 @@
       "reason": "No PS4/PS VR reference match; platform/conversion review needed",
       "url": "https://www.igdb.com/games/gex-3-deep-cover-gecko",
       "platforms": [
-        "PlayStation"
+        "PlayStation 3",
+        "PlayStation",
+        "PlayStation Portable"
       ],
       "listings": [
         "Gex 3 Deep Cover Gecko"
@@ -302085,7 +302146,7 @@
       ]
     }
   ],
-  "updated_at": "2026-11-28T03:32:55.450347+00:00",
+  "updated_at": "2026-11-29T03:34:22.161196+00:00",
   "regions": {
     "summary": {
       "links": 45403,
