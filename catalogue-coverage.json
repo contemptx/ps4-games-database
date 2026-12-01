@@ -1,20 +1,20 @@
 {
-  "as_of": "2026-11-30",
-  "reference_fetched_at": "2026-11-30T03:37:08.450853+00:00",
+  "as_of": "2026-12-01",
+  "reference_fetched_at": "2026-12-01T03:43:49.766357+00:00",
   "policy": "IGDB reference identities with a PS4 or original PS VR release dated on or before the snapshot date. Main games, standalone expansions, ports, remakes, remasters and expanded games are included. Explicit edition parents and reviewed duplicate-ID aliases count once. DLC, updates, bundles, episodes, seasons, mods and forks are excluded. Future, undated and explicitly unreleased records are excluded; partial dates qualify only after the end of their stated period. This is a third-party reference, not Sony's official total. An unmatched ID is a candidate gap, not proof that a game is missing. Regional variants do not increase the unique-title count.",
   "summary": {
     "catalogue_unique_identities": 5360,
-    "reference_unique_games": 13327,
+    "reference_unique_games": 13336,
     "reference_matches": 4138,
-    "reference_gaps": 9189,
+    "reference_gaps": 9198,
     "matches_with_labelled_base": 3679,
     "local_ps4_or_psvr_reference": 4197,
     "local_without_ps4_reference": 1155,
     "local_identities_without_igdb": 8,
     "local_outside_dated_benchmark": 1222,
     "excluded_reference_records": {
-      "future_undated_or_unreleased_date": 787,
-      "out_of_scope_type": 5395,
+      "future_undated_or_unreleased_date": 786,
+      "out_of_scope_type": 5396,
       "unreleased_status": 317,
       "unresolved_edition_parent": 12
     }
@@ -54313,6 +54313,25 @@
       ],
       "first_ps4_release": "2019-12-06",
       "release_date_label": "Dec 06, 2019",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 431466,
+      "name": "Claw Below",
+      "url": "https://www.igdb.com/games/claw-below",
+      "game_type": "main_game",
+      "reference_ids": [
+        431466
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-11-28",
+      "release_date_label": "Nov 28, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -156729,6 +156748,25 @@
       "has_labelled_base": true
     },
     {
+      "canonical_id": 429494,
+      "name": "Mr Sticky's Ragdoll Launch",
+      "url": "https://www.igdb.com/games/mr-stickys-ragdoll-launch",
+      "game_type": "main_game",
+      "reference_ids": [
+        429494
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-11-13",
+      "release_date_label": "Nov 13, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 245711,
       "name": "Mr. Brocco & Co.",
       "url": "https://www.igdb.com/games/mr-brocco-and-co",
@@ -161817,6 +161855,27 @@
         "EUR"
       ],
       "has_labelled_base": true
+    },
+    {
+      "canonical_id": 331470,
+      "name": "Nefiriya and the Sands of Eternity",
+      "url": "https://www.igdb.com/games/nefiriya-and-the-sands-of-eternity",
+      "game_type": "main_game",
+      "reference_ids": [
+        331470
+      ],
+      "reference_regions": [
+        "JPN",
+        "KOR",
+        "USA"
+      ],
+      "first_ps4_release": "2026-11-12",
+      "release_date_label": "Nov 12, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
     },
     {
       "canonical_id": 33452,
@@ -201051,6 +201110,27 @@
       "has_labelled_base": true
     },
     {
+      "canonical_id": 60272,
+      "name": "RPG Shelterra the Skyworld",
+      "url": "https://www.igdb.com/games/rpg-shelterra-the-skyworld",
+      "game_type": "main_game",
+      "reference_ids": [
+        60272
+      ],
+      "reference_regions": [
+        "JPN",
+        "KOR",
+        "USA"
+      ],
+      "first_ps4_release": "2026-11-05",
+      "release_date_label": "Nov 05, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 110395,
       "name": "RPG Time: The Legend of Wright",
       "url": "https://www.igdb.com/games/rpg-time-the-legend-of-wright",
@@ -202224,8 +202304,26 @@
       "url": "https://www.igdb.com/games/rust",
       "game_type": "main_game",
       "reference_ids": [
+        146116
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2021-05-21",
+      "release_date_label": "May 21, 2021",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 145149,
+      "name": "Rust: Console Edition",
+      "url": "https://www.igdb.com/games/rust-console-edition",
+      "game_type": "port",
+      "reference_ids": [
         145149,
-        146116,
         164658
       ],
       "reference_regions": [
@@ -205560,6 +205658,25 @@
       ],
       "first_ps4_release": "2023-12-08",
       "release_date_label": "Dec 08, 2023",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 429701,
+      "name": "Savoury Cascade",
+      "url": "https://www.igdb.com/games/savoury-cascade",
+      "game_type": "main_game",
+      "reference_ids": [
+        429701
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-11-18",
+      "release_date_label": "Nov 18, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -229230,6 +229347,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 282298,
+      "name": "Sunset Motel",
+      "url": "https://www.igdb.com/games/sunset-motel",
+      "game_type": "main_game",
+      "reference_ids": [
+        282298
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-05-07",
+      "release_date_label": "May 07, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 138426,
       "name": "Sunshine Manor",
       "url": "https://www.igdb.com/games/sunshine-manor",
@@ -229337,6 +229473,27 @@
       ],
       "first_ps4_release": "2022-06-05",
       "release_date_label": "Jun 05, 2022",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 331521,
+      "name": "Super Astro Cat",
+      "url": "https://www.igdb.com/games/super-astro-cat",
+      "game_type": "main_game",
+      "reference_ids": [
+        331521
+      ],
+      "reference_regions": [
+        "JPN",
+        "KOR",
+        "USA"
+      ],
+      "first_ps4_release": "2026-11-09",
+      "release_date_label": "Nov 09, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -239652,6 +239809,27 @@
         "USA"
       ],
       "has_labelled_base": true
+    },
+    {
+      "canonical_id": 415397,
+      "name": "The Canon Keeper",
+      "url": "https://www.igdb.com/games/the-canon-keeper",
+      "game_type": "main_game",
+      "reference_ids": [
+        415397
+      ],
+      "reference_regions": [
+        "JPN",
+        "KOR",
+        "USA"
+      ],
+      "first_ps4_release": "2026-11-15",
+      "release_date_label": "Nov 15, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
     },
     {
       "canonical_id": 219049,
@@ -302187,7 +302365,7 @@
       ]
     }
   ],
-  "updated_at": "2026-11-30T03:37:09.117342+00:00",
+  "updated_at": "2026-12-01T03:43:50.426445+00:00",
   "regions": {
     "summary": {
       "links": 45403,
