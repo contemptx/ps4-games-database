@@ -1,7 +1,7 @@
 var igdbMetadata = {
   "schema_version": 1,
   "source": "IGDB",
-  "updated_at": "2026-12-01T03:41:05.186449+00:00",
+  "updated_at": "2026-12-02T03:37:46.125183+00:00",
   "popularity_metric": "IGDB visits",
   "release_policy": "Earliest known PS4 release across regions; partial dates retain precision",
   "summary": {
@@ -550,7 +550,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1lat.jpg",
       "rating": 80.3,
-      "rating_count": 820
+      "rating_count": 822
     },
     "A Plague Tale Innocence PS4": {
       "igdb_id": 27316,
@@ -564,7 +564,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1lat.jpg",
       "rating": 80.3,
-      "rating_count": 820
+      "rating_count": 822
     },
     "A Short Hike": {
       "igdb_id": 116753,
@@ -1962,7 +1962,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3c4f.jpg",
       "rating": 64.1,
-      "rating_count": 21
+      "rating_count": 22
     },
     "Alex Kidd in Miracle World DX PS4": {
       "igdb_id": 134561,
@@ -1976,7 +1976,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3c4f.jpg",
       "rating": 64.1,
-      "rating_count": 21
+      "rating_count": 22
     },
     "Alfred Hitchcock Vertigo": {
       "igdb_id": 151844,
@@ -3823,7 +3823,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rbe.jpg",
       "rating": 81.4,
-      "rating_count": 1121
+      "rating_count": 1122
     },
     "Assassins Creed Origins PS4": {
       "igdb_id": 28540,
@@ -3837,7 +3837,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rbe.jpg",
       "rating": 81.4,
-      "rating_count": 1121
+      "rating_count": 1122
     },
     "Assault Android Cactus": {
       "igdb_id": 8644,
@@ -5317,7 +5317,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9f4g.jpg",
       "rating": 85.8,
-      "rating_count": 420
+      "rating_count": 421
     },
     "Baldo The Guardian Owls": {
       "igdb_id": 118873,
@@ -5471,7 +5471,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coagib.jpg",
       "rating": 84.8,
-      "rating_count": 1538
+      "rating_count": 1539
     },
     "Batman Arkham Knight Premium Edition": {
       "igdb_id": 52440,
@@ -5699,7 +5699,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2n9d.jpg",
       "rating": 77.8,
-      "rating_count": 904
+      "rating_count": 905
     },
     "Battlefield 1 PS4": {
       "igdb_id": 18320,
@@ -5713,7 +5713,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2n9d.jpg",
       "rating": 77.8,
-      "rating_count": 904
+      "rating_count": 905
     },
     "Battlefield 4": {
       "igdb_id": 1979,
@@ -5783,7 +5783,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1xbv.jpg",
       "rating": 70.7,
-      "rating_count": 425
+      "rating_count": 426
     },
     "Battlefield V PS4": {
       "igdb_id": 83728,
@@ -5797,7 +5797,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1xbv.jpg",
       "rating": 70.7,
-      "rating_count": 425
+      "rating_count": 426
     },
     "Battleship": {
       "igdb_id": 22445,
@@ -8390,7 +8390,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaauv.jpg",
       "rating": 73.7,
-      "rating_count": 130
+      "rating_count": 131
     },
     "Brotato PS4": {
       "igdb_id": 199116,
@@ -8404,7 +8404,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaauv.jpg",
       "rating": 73.7,
-      "rating_count": 130
+      "rating_count": 131
     },
     "Brothers A Tale of Two Sons": {
       "igdb_id": 1334,
@@ -8954,7 +8954,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2n6j.jpg",
       "rating": 73.8,
-      "rating_count": 225
+      "rating_count": 226
     },
     "Call Of Duty Black Ops Iii": {
       "igdb_id": 9509,
@@ -8968,7 +8968,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co20yw.jpg",
       "rating": 67.6,
-      "rating_count": 594
+      "rating_count": 595
     },
     "Call Of Duty Modern Warfare Iii": {
       "igdb_id": 260780,
@@ -8981,8 +8981,8 @@ var igdbMetadata = {
       "popularity": 6.4799269536e-05,
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7ctx.jpg",
-      "rating": 60.2,
-      "rating_count": 191
+      "rating": 60.7,
+      "rating_count": 192
     },
     "Call of Cthulhu": {
       "igdb_id": 9176,
@@ -9024,7 +9024,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1wky.jpg",
       "rating": 71.7,
-      "rating_count": 636
+      "rating_count": 637
     },
     "Call of Duty Advanced Warfare PS4": {
       "igdb_id": 6632,
@@ -9038,7 +9038,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1wky.jpg",
       "rating": 71.7,
-      "rating_count": 636
+      "rating_count": 637
     },
     "Call of Duty Black Ops 3": {
       "igdb_id": 9509,
@@ -9052,7 +9052,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co20yw.jpg",
       "rating": 67.6,
-      "rating_count": 594
+      "rating_count": 595
     },
     "Call of Duty Black Ops 3 PS4": {
       "igdb_id": 9509,
@@ -9066,7 +9066,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co20yw.jpg",
       "rating": 67.6,
-      "rating_count": 594
+      "rating_count": 595
     },
     "Call of Duty Black Ops 4": {
       "igdb_id": 83727,
@@ -9108,7 +9108,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8zis.jpg",
       "rating": 73.9,
-      "rating_count": 189
+      "rating_count": 190
     },
     "Call of Duty Black Ops 6 PS4": {
       "igdb_id": 302156,
@@ -9122,7 +9122,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8zis.jpg",
       "rating": 73.9,
-      "rating_count": 189
+      "rating_count": 190
     },
     "Call of Duty Black Ops Cold War": {
       "igdb_id": 137001,
@@ -9136,7 +9136,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2n6j.jpg",
       "rating": 73.8,
-      "rating_count": 225
+      "rating_count": 226
     },
     "Call of Duty Ghosts": {
       "igdb_id": 2033,
@@ -9150,7 +9150,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3b15.jpg",
       "rating": 64.8,
-      "rating_count": 730
+      "rating_count": 731
     },
     "Call of Duty Ghosts PS4": {
       "igdb_id": 2033,
@@ -9164,7 +9164,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3b15.jpg",
       "rating": 64.8,
-      "rating_count": 730
+      "rating_count": 731
     },
     "Call of Duty Infinite Warfare": {
       "igdb_id": 18968,
@@ -9178,7 +9178,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1wkp.jpg",
       "rating": 70.7,
-      "rating_count": 415
+      "rating_count": 416
     },
     "Call of Duty Infinite Warfare PS4": {
       "igdb_id": 18968,
@@ -9192,7 +9192,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1wkp.jpg",
       "rating": 70.7,
-      "rating_count": 415
+      "rating_count": 416
     },
     "Call of Duty Modern Warfare": {
       "igdb_id": 119177,
@@ -9206,7 +9206,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rsg.jpg",
       "rating": 79.6,
-      "rating_count": 480
+      "rating_count": 481
     },
     "Call of Duty Modern Warfare 2 Campaign Remastered": {
       "igdb_id": 95062,
@@ -9247,8 +9247,8 @@ var igdbMetadata = {
       "popularity": 6.4799269536e-05,
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7ctx.jpg",
-      "rating": 60.2,
-      "rating_count": 191
+      "rating": 60.7,
+      "rating_count": 192
     },
     "Call of Duty Modern Warfare PS4": {
       "igdb_id": 119177,
@@ -9262,7 +9262,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rsg.jpg",
       "rating": 79.6,
-      "rating_count": 480
+      "rating_count": 481
     },
     "Call of Duty Modern Warfare Remastered": {
       "igdb_id": 24920,
@@ -9304,7 +9304,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3kq8.jpg",
       "rating": 63.3,
-      "rating_count": 116
+      "rating_count": 117
     },
     "Call of Duty Vanguard PS4": {
       "igdb_id": 165067,
@@ -9318,7 +9318,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3kq8.jpg",
       "rating": 63.3,
-      "rating_count": 116
+      "rating_count": 117
     },
     "Call of Duty WWII": {
       "igdb_id": 28204,
@@ -9332,7 +9332,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rdj.jpg",
       "rating": 74.2,
-      "rating_count": 616
+      "rating_count": 617
     },
     "Call of Duty WWII Digital Deluxe Edition": {
       "igdb_id": 52717,
@@ -9360,7 +9360,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rdj.jpg",
       "rating": 74.2,
-      "rating_count": 616
+      "rating_count": 617
     },
     "Call of The Sea": {
       "igdb_id": 133306,
@@ -9868,7 +9868,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1qlq.jpg",
       "rating": 70.4,
-      "rating_count": 97
+      "rating_count": 98
     },
     "Cat Quest 2": {
       "igdb_id": 101869,
@@ -11667,7 +11667,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2evj.jpg",
       "rating": 83.2,
-      "rating_count": 978
+      "rating_count": 979
     },
     "Control PS4": {
       "igdb_id": 103329,
@@ -11681,7 +11681,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2evj.jpg",
       "rating": 83.2,
-      "rating_count": 978
+      "rating_count": 979
     },
     "Control Ultimate Edition": {
       "igdb_id": 136604,
@@ -12921,7 +12921,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaih8.jpg",
       "rating": 83.3,
-      "rating_count": 1679
+      "rating_count": 1681
     },
     "DC League of Super Pets The Adventures of Krypto and Ace": {
       "igdb_id": 183648,
@@ -13804,7 +13804,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob9ed.jpg",
       "rating": 87.2,
-      "rating_count": 2002
+      "rating_count": 2003
     },
     "Dark Souls Iii The Fire Fades Edition": {
       "igdb_id": 28210,
@@ -13832,7 +13832,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobazz.jpg",
       "rating": 86.9,
-      "rating_count": 573
+      "rating_count": 575
     },
     "Dark Souls Remastered PS4": {
       "igdb_id": 81085,
@@ -13846,7 +13846,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobazz.jpg",
       "rating": 86.9,
-      "rating_count": 573
+      "rating_count": 575
     },
     "Dark Thrones": {
       "igdb_id": 165173,
@@ -14141,8 +14141,8 @@ var igdbMetadata = {
       "popularity": 4.712674148e-05,
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaaqs.jpg",
-      "rating": 51.7,
-      "rating_count": 186
+      "rating": 51.8,
+      "rating_count": 187
     },
     "DayZ PS4": {
       "igdb_id": 2117,
@@ -14155,8 +14155,8 @@ var igdbMetadata = {
       "popularity": 4.712674148e-05,
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaaqs.jpg",
-      "rating": 51.7,
-      "rating_count": 186
+      "rating": 51.8,
+      "rating_count": 187
     },
     "Daylight": {
       "igdb_id": 5593,
@@ -14240,7 +14240,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co94bn.jpg",
       "rating": 79.5,
-      "rating_count": 618
+      "rating_count": 619
     },
     "Days of Doom": {
       "igdb_id": 251728,
@@ -14315,7 +14315,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5zky.jpg",
       "rating": 70.6,
-      "rating_count": 442
+      "rating_count": 443
     },
     "Dead Cells": {
       "igdb_id": 26855,
@@ -14779,7 +14779,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocsvh.jpg",
       "rating": 85.9,
-      "rating_count": 915
+      "rating_count": 916
     },
     "Death Stranding PS4": {
       "igdb_id": 19564,
@@ -14793,7 +14793,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocsvh.jpg",
       "rating": 85.9,
-      "rating_count": 915
+      "rating_count": 916
     },
     "Death end re Quest Code Z PS4": {
       "igdb_id": 292873,
@@ -15246,7 +15246,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocot9.jpg",
       "rating": 82.4,
-      "rating_count": 1316
+      "rating_count": 1317
     },
     "Detroit Become Human PS4": {
       "igdb_id": 14362,
@@ -15260,7 +15260,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocot9.jpg",
       "rating": 82.4,
-      "rating_count": 1316
+      "rating_count": 1317
     },
     "Deus Ex Mankind Divided": {
       "igdb_id": 9498,
@@ -17494,7 +17494,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co65yq.jpg",
       "rating": 79.5,
-      "rating_count": 1071
+      "rating_count": 1073
     },
     "Dying Light 2 Stay Human": {
       "igdb_id": 102584,
@@ -17508,7 +17508,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co65yk.jpg",
       "rating": 71.2,
-      "rating_count": 236
+      "rating_count": 237
     },
     "Dying Light Definitive Edition": {
       "igdb_id": 205006,
@@ -17556,7 +17556,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co661a.jpg",
       "rating": 76.4,
-      "rating_count": 66
+      "rating_count": 65
     },
     "Dynamite Fishing World Games": {
       "igdb_id": 59898,
@@ -18374,7 +18374,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4jni.jpg",
       "rating": 93.4,
-      "rating_count": 2367
+      "rating_count": 2368
     },
     "Elden Ring Nightreign": {
       "igdb_id": 325591,
@@ -18428,7 +18428,7 @@ var igdbMetadata = {
       "url": "https://www.igdb.com/games/eldest-souls",
       "popularity": 1.178168537e-05,
       "popularity_calculated_at": 1796084686,
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod7ux.jpg",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgm7.jpg",
       "rating": 70.6,
       "rating_count": 17
     },
@@ -18442,7 +18442,7 @@ var igdbMetadata = {
       "url": "https://www.igdb.com/games/eldest-souls",
       "popularity": 1.178168537e-05,
       "popularity_calculated_at": 1796084686,
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod7ux.jpg",
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgm7.jpg",
       "rating": 70.6,
       "rating_count": 17
     },
@@ -19972,7 +19972,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1yc6.jpg",
       "rating": 79.5,
-      "rating_count": 1760
+      "rating_count": 1761
     },
     "Fallout 4 Game of The Year Edition": {
       "igdb_id": 54612,
@@ -20166,7 +20166,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2npa.jpg",
       "rating": 75.7,
-      "rating_count": 1180
+      "rating_count": 1181
     },
     "Far Cry 5": {
       "igdb_id": 28552,
@@ -20180,7 +20180,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co21a6.jpg",
       "rating": 75.8,
-      "rating_count": 875
+      "rating_count": 876
     },
     "Far Cry 5 Gold Edition": {
       "igdb_id": 53011,
@@ -20204,7 +20204,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co21a6.jpg",
       "rating": 75.8,
-      "rating_count": 875
+      "rating_count": 876
     },
     "Far Cry 6": {
       "igdb_id": 126290,
@@ -20218,7 +20218,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2npg.jpg",
       "rating": 68.5,
-      "rating_count": 258
+      "rating_count": 259
     },
     "Far Cry New Dawn Deluxe Edition": {
       "igdb_id": 113195,
@@ -20242,7 +20242,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1vpg.jpg",
       "rating": 65.3,
-      "rating_count": 256
+      "rating_count": 258
     },
     "Far Cry Primal Apex Edition": {
       "igdb_id": 54033,
@@ -20268,7 +20268,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co28ha.jpg",
       "rating": 71.4,
-      "rating_count": 499
+      "rating_count": 500
     },
     "Farlands Journey PS4": {
       "igdb_id": 301337,
@@ -20320,7 +20320,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4i40.jpg",
       "rating": 70.1,
-      "rating_count": 14
+      "rating_count": 15
     },
     "Farmers Dynasty": {
       "igdb_id": 75102,
@@ -20794,7 +20794,7 @@ var igdbMetadata = {
       "url": "https://www.igdb.com/games/feudal-alloy",
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1idk.jpg",
       "rating": 78.8,
-      "rating_count": 14
+      "rating_count": 15
     },
     "Fight N Rage PS4": {
       "igdb_id": 59573,
@@ -21542,7 +21542,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coclez.jpg",
       "rating": 71.2,
-      "rating_count": 270
+      "rating_count": 271
     },
     "For Honor PS4": {
       "igdb_id": 11162,
@@ -21556,7 +21556,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coclez.jpg",
       "rating": 71.2,
-      "rating_count": 270
+      "rating_count": 271
     },
     "For The King": {
       "igdb_id": 20331,
@@ -21798,7 +21798,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coda0c.jpg",
       "rating": 71.1,
-      "rating_count": 1022
+      "rating_count": 1023
     },
     "Fortnite PS4": {
       "igdb_id": 1905,
@@ -21812,7 +21812,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coda0c.jpg",
       "rating": 71.1,
-      "rating_count": 1022
+      "rating_count": 1023
     },
     "Foul Play": {
       "igdb_id": 5895,
@@ -22490,7 +22490,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1qv5.jpg",
       "rating": 80.9,
-      "rating_count": 571
+      "rating_count": 572
     },
     "GYLT": {
       "igdb_id": 119247,
@@ -23696,7 +23696,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobkt6.jpg",
       "rating": 91.9,
-      "rating_count": 3661
+      "rating_count": 3663
     },
     "God of War 3 Remastered": {
       "igdb_id": 19959,
@@ -23738,7 +23738,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coba3d.jpg",
       "rating": 90.9,
-      "rating_count": 1212
+      "rating_count": 1213
     },
     "Gods Will Fall": {
       "igdb_id": 141207,
@@ -24250,8 +24250,8 @@ var igdbMetadata = {
       "popularity": 0.000212070336662,
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lb8.jpg",
-      "rating": 84.4,
-      "rating_count": 1645
+      "rating": 84.3,
+      "rating_count": 1646
     },
     "Grand Theft Auto Iii The Definitive Edition": {
       "igdb_id": 178123,
@@ -25090,8 +25090,8 @@ var igdbMetadata = {
       "popularity": 4.4181320138e-05,
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1m51.jpg",
-      "rating": 80.0,
-      "rating_count": 52
+      "rating": 78.7,
+      "rating_count": 53
     },
     "Guns Gore and Cannoli 2": {
       "igdb_id": 56870,
@@ -25104,8 +25104,8 @@ var igdbMetadata = {
       "popularity": 8.836264028e-06,
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/j10dhassxmqqqiyksbwo.jpg",
-      "rating": 75.5,
-      "rating_count": 27
+      "rating": 74.6,
+      "rating_count": 28
     },
     "Guns Gore and Cannoli 2 PS4": {
       "igdb_id": 56870,
@@ -25118,8 +25118,8 @@ var igdbMetadata = {
       "popularity": 8.836264028e-06,
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/j10dhassxmqqqiyksbwo.jpg",
-      "rating": 75.5,
-      "rating_count": 27
+      "rating": 74.6,
+      "rating_count": 28
     },
     "Guns Gore and Cannoli PS4": {
       "igdb_id": 13187,
@@ -25132,8 +25132,8 @@ var igdbMetadata = {
       "popularity": 4.4181320138e-05,
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1m51.jpg",
-      "rating": 80.0,
-      "rating_count": 52
+      "rating": 78.7,
+      "rating_count": 53
     },
     "Gunvolt Chronicles Luminous Avenger iX": {
       "igdb_id": 101177,
@@ -26399,7 +26399,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co67qo.jpg",
       "rating": 71.5,
-      "rating_count": 194
+      "rating_count": 195
     },
     "High on Life PS4": {
       "igdb_id": 204618,
@@ -26413,7 +26413,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co67qo.jpg",
       "rating": 71.5,
-      "rating_count": 194
+      "rating_count": 195
     },
     "Hillbilly Doomsday PS4": {
       "igdb_id": 205077,
@@ -27274,7 +27274,7 @@ var igdbMetadata = {
       "popularity": 2.0617949398e-05,
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1j62.jpg",
-      "rating": 55.6,
+      "rating": 55.5,
       "rating_count": 30
     },
     "How To Survive Storm Warning Edition": {
@@ -27302,7 +27302,7 @@ var igdbMetadata = {
       "popularity": 2.0617949398e-05,
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1j62.jpg",
-      "rating": 55.6,
+      "rating": 55.5,
       "rating_count": 30
     },
     "Hue": {
@@ -27479,7 +27479,7 @@ var igdbMetadata = {
       "url": "https://www.igdb.com/games/hunting-simulator",
       "popularity": 1.178168537e-05,
       "popularity_calculated_at": 1796084686,
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/iw3zakzkb9go3epahqiy.jpg"
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codh8k.jpg"
     },
     "Hunting Simulator 2": {
       "igdb_id": 130000,
@@ -27515,7 +27515,7 @@ var igdbMetadata = {
       "url": "https://www.igdb.com/games/hunting-simulator",
       "popularity": 1.178168537e-05,
       "popularity_calculated_at": 1796084686,
-      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/iw3zakzkb9go3epahqiy.jpg"
+      "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codh8k.jpg"
     },
     "Hustle Kings VR": {
       "igdb_id": 25834,
@@ -28595,7 +28595,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob22v.jpg",
       "rating": 88.4,
-      "rating_count": 1194
+      "rating_count": 1195
     },
     "It Takes Two PS4": {
       "igdb_id": 135243,
@@ -28609,7 +28609,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob22v.jpg",
       "rating": 88.4,
-      "rating_count": 1194
+      "rating_count": 1195
     },
     "Itadaki Smash": {
       "igdb_id": 148312,
@@ -30240,8 +30240,8 @@ var igdbMetadata = {
       "popularity": 6.1853848193e-05,
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4aqi.jpg",
-      "rating": 78.6,
-      "rating_count": 479
+      "rating": 78.5,
+      "rating_count": 480
     },
     "Kingdom Come Deliverance Royal Edition": {
       "igdb_id": 116794,
@@ -31439,7 +31439,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1qrs.jpg",
       "rating": 80.9,
-      "rating_count": 1635
+      "rating_count": 1636
     },
     "LIVE A LIVE": {
       "igdb_id": 191407,
@@ -32353,7 +32353,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r8e.jpg",
       "rating": 83.0,
-      "rating_count": 1909
+      "rating_count": 1911
     },
     "Life Is Strange 2 PS4": {
       "igdb_id": 62151,
@@ -32621,7 +32621,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1qrs.jpg",
       "rating": 80.9,
-      "rating_count": 1635
+      "rating_count": 1636
     },
     "Little Big Workshop": {
       "igdb_id": 124131,
@@ -34095,7 +34095,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co26zi.jpg",
       "rating": 72.9,
-      "rating_count": 145
+      "rating_count": 146
     },
     "Mafia 2 Definitive Edition PS4": {
       "igdb_id": 134071,
@@ -34109,7 +34109,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co26zi.jpg",
       "rating": 72.9,
-      "rating_count": 145
+      "rating_count": 146
     },
     "Mafia 3 Definitive Edition": {
       "igdb_id": 134073,
@@ -34151,7 +34151,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co26vl.jpg",
       "rating": 79.2,
-      "rating_count": 496
+      "rating_count": 498
     },
     "Mafia Definitive Edition PS4": {
       "igdb_id": 134070,
@@ -34165,7 +34165,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co26vl.jpg",
       "rating": 79.2,
-      "rating_count": 496
+      "rating_count": 498
     },
     "Mafia Iii": {
       "igdb_id": 11492,
@@ -34179,7 +34179,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2mll.jpg",
       "rating": 67.1,
-      "rating_count": 495
+      "rating_count": 496
     },
     "Mages and Treasures": {
       "igdb_id": 140787,
@@ -34399,7 +34399,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lcm.jpg",
       "rating": 77.9,
-      "rating_count": 248
+      "rating_count": 249
     },
     "Mantis Burn Racing": {
       "igdb_id": 24918,
@@ -34894,7 +34894,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3wb2.jpg",
       "rating": 85.6,
-      "rating_count": 1815
+      "rating_count": 1816
     },
     "Max The Curse of Brotherhood": {
       "igdb_id": 4848,
@@ -35831,7 +35831,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaroh.jpg",
       "rating": 83.0,
-      "rating_count": 691
+      "rating_count": 692
     },
     "Metro Exodus Gold Edition": {
       "igdb_id": 95059,
@@ -35857,7 +35857,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaroh.jpg",
       "rating": 83.0,
-      "rating_count": 691
+      "rating_count": 692
     },
     "Metro Redux": {
       "igdb_id": 6880,
@@ -35871,7 +35871,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4b2q.jpg",
       "rating": 82.5,
-      "rating_count": 160
+      "rating_count": 161
     },
     "Metro Redux PS4": {
       "igdb_id": 6880,
@@ -35885,7 +35885,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4b2q.jpg",
       "rating": 82.5,
-      "rating_count": 160
+      "rating_count": 161
     },
     "Metro Simulator": {
       "igdb_id": 154904,
@@ -36259,7 +36259,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8fu7.jpg",
       "rating": 81.4,
-      "rating_count": 599
+      "rating_count": 601
     },
     "Minecraft PlayStation 4 Edition": {
       "igdb_id": 93620,
@@ -37349,7 +37349,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co227z.jpg",
       "rating": 69.7,
-      "rating_count": 108
+      "rating_count": 109
     },
     "Mortal Shell PS4": {
       "igdb_id": 132050,
@@ -37363,7 +37363,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co227z.jpg",
       "rating": 69.7,
-      "rating_count": 108
+      "rating_count": 109
     },
     "Mortisomem PS4": {
       "igdb_id": 272604,
@@ -37671,8 +37671,8 @@ var igdbMetadata = {
       "popularity": 4.712674148e-05,
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1y8y.jpg",
-      "rating": 84.4,
-      "rating_count": 404
+      "rating": 84.3,
+      "rating_count": 405
     },
     "Mountain Racing": {
       "igdb_id": 99240,
@@ -42241,7 +42241,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1yat.jpg",
       "rating": 76.8,
-      "rating_count": 726
+      "rating_count": 727
     },
     "Outlast 2": {
       "igdb_id": 14390,
@@ -42283,7 +42283,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1yat.jpg",
       "rating": 76.8,
-      "rating_count": 726
+      "rating_count": 727
     },
     "Outlast Trinity": {
       "igdb_id": 28230,
@@ -46743,7 +46743,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1q1f.jpg",
       "rating": 93.3,
-      "rating_count": 3965
+      "rating_count": 3967
     },
     "Red Dead Revolver": {
       "igdb_id": 1969,
@@ -46994,8 +46994,8 @@ var igdbMetadata = {
       "popularity": 2.9454213425e-05,
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coct8j.jpg",
-      "rating": 76.5,
-      "rating_count": 307
+      "rating": 76.6,
+      "rating_count": 308
     },
     "Remnant From the Ashes PS4": {
       "igdb_id": 105049,
@@ -47008,8 +47008,8 @@ var igdbMetadata = {
       "popularity": 2.9454213425e-05,
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coct8j.jpg",
-      "rating": 76.5,
-      "rating_count": 307
+      "rating": 76.6,
+      "rating_count": 308
     },
     "Remoteness": {
       "igdb_id": 190111,
@@ -47125,7 +47125,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocw1u.jpg",
       "rating": 77.5,
-      "rating_count": 630
+      "rating_count": 631
     },
     "Resident Evil 7 Biohazard Gold Edition": {
       "igdb_id": 57692,
@@ -47153,7 +47153,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobtwh.jpg",
       "rating": 84.0,
-      "rating_count": 1119
+      "rating_count": 1120
     },
     "Resident Evil 7 Teaser Beginning Hour": {
       "igdb_id": 90566,
@@ -47813,7 +47813,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rqa.jpg",
       "rating": 81.2,
-      "rating_count": 1357
+      "rating_count": 1358
     },
     "Risen": {
       "igdb_id": 226682,
@@ -48329,7 +48329,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocyri.jpg",
       "rating": 81.5,
-      "rating_count": 1235
+      "rating_count": 1236
     },
     "Rocket League Ultimate Edition": {
       "igdb_id": 106682,
@@ -49605,7 +49605,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5pxl.jpg",
       "rating": 56.2,
-      "rating_count": 72
+      "rating_count": 73
     },
     "Saints Row Gat Out of Hell": {
       "igdb_id": 7708,
@@ -49618,8 +49618,8 @@ var igdbMetadata = {
       "popularity": 4.4181320138e-05,
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co23fw.jpg",
-      "rating": 67.1,
-      "rating_count": 167
+      "rating": 67.0,
+      "rating_count": 168
     },
     "Saints Row Gat Out of Hell PS4": {
       "igdb_id": 7708,
@@ -49632,8 +49632,8 @@ var igdbMetadata = {
       "popularity": 4.4181320138e-05,
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co23fw.jpg",
-      "rating": 67.1,
-      "rating_count": 167
+      "rating": 67.0,
+      "rating_count": 168
     },
     "Saints Row PS4": {
       "igdb_id": 165346,
@@ -49647,7 +49647,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5pxl.jpg",
       "rating": 56.2,
-      "rating_count": 72
+      "rating_count": 73
     },
     "Saints Row The Third Remastered": {
       "igdb_id": 132097,
@@ -49715,7 +49715,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3wku.jpg",
       "rating": 79.8,
-      "rating_count": 64
+      "rating_count": 65
     },
     "Sally Face PS4": {
       "igdb_id": 26580,
@@ -49729,7 +49729,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3wku.jpg",
       "rating": 79.8,
-      "rating_count": 64
+      "rating_count": 65
     },
     "Salt and Sacrifice": {
       "igdb_id": 152065,
@@ -50975,7 +50975,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1vcn.jpg",
       "rating": 77.5,
-      "rating_count": 698
+      "rating_count": 699
     },
     "Shadow of The Tomb Raider Definitive Edition": {
       "igdb_id": 123051,
@@ -52825,7 +52825,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4ehj.jpg",
       "rating": 70.2,
-      "rating_count": 63
+      "rating_count": 64
     },
     "Sniper Elite 5 PS4": {
       "igdb_id": 116238,
@@ -52839,7 +52839,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4ehj.jpg",
       "rating": 70.2,
-      "rating_count": 63
+      "rating_count": 64
     },
     "Sniper Elite Resistance": {
       "igdb_id": 314238,
@@ -52853,7 +52853,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9brt.jpg",
       "rating": 61.6,
-      "rating_count": 24
+      "rating_count": 25
     },
     "Sniper Elite Resistance Deluxe Edition": {
       "igdb_id": 324606,
@@ -52886,8 +52886,8 @@ var igdbMetadata = {
       "popularity": 2.945421343e-06,
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2urq.jpg",
-      "rating": 68.2,
-      "rating_count": 28
+      "rating": 68.3,
+      "rating_count": 29
     },
     "Sniper Elite V2 Remastered PS4": {
       "igdb_id": 116191,
@@ -52900,8 +52900,8 @@ var igdbMetadata = {
       "popularity": 2.945421343e-06,
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2urq.jpg",
-      "rating": 68.2,
-      "rating_count": 28
+      "rating": 68.3,
+      "rating_count": 29
     },
     "Sniper Ghost Warrior 3": {
       "igdb_id": 10964,
@@ -52915,7 +52915,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa11j.jpg",
       "rating": 54.1,
-      "rating_count": 59
+      "rating_count": 60
     },
     "Sniper Ghost Warrior 3 PS4": {
       "igdb_id": 10964,
@@ -52929,7 +52929,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa11j.jpg",
       "rating": 54.1,
-      "rating_count": 59
+      "rating_count": 60
     },
     "Sniper Ghost Warrior 3 Season Pass Edition": {
       "igdb_id": 82416,
@@ -52953,7 +52953,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1ts7.jpg",
       "rating": 70.4,
-      "rating_count": 35
+      "rating_count": 36
     },
     "Sniper Ghost Warrior Contracts 2": {
       "igdb_id": 138980,
@@ -52966,8 +52966,8 @@ var igdbMetadata = {
       "popularity": 8.5417218933e-05,
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2nuh.jpg",
-      "rating": 65.4,
-      "rating_count": 24
+      "rating": 65.3,
+      "rating_count": 25
     },
     "Sniper Ghost Warrior Contracts 2 PS4": {
       "igdb_id": 138980,
@@ -52980,8 +52980,8 @@ var igdbMetadata = {
       "popularity": 8.5417218933e-05,
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2nuh.jpg",
-      "rating": 65.4,
-      "rating_count": 24
+      "rating": 65.3,
+      "rating_count": 25
     },
     "Sniper Ghost Warrior Contracts PS4": {
       "igdb_id": 107155,
@@ -52995,7 +52995,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1ts7.jpg",
       "rating": 70.4,
-      "rating_count": 35
+      "rating_count": 36
     },
     "Snow Madness": {
       "igdb_id": 224201,
@@ -56156,7 +56156,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa938.jpg",
       "rating": 83.0,
-      "rating_count": 623
+      "rating_count": 624
     },
     "Subnautica Below Zero": {
       "igdb_id": 107315,
@@ -56198,7 +56198,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coa938.jpg",
       "rating": 83.0,
-      "rating_count": 623
+      "rating_count": 624
     },
     "Sudden Strike 4": {
       "igdb_id": 22399,
@@ -58737,8 +58737,8 @@ var igdbMetadata = {
       "popularity": 2.945421343e-06,
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9s6r.jpg",
-      "rating": 71.3,
-      "rating_count": 23
+      "rating": 72.1,
+      "rating_count": 24
     },
     "Terminator Resistance": {
       "igdb_id": 122611,
@@ -58752,7 +58752,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1s30.jpg",
       "rating": 69.9,
-      "rating_count": 65
+      "rating_count": 66
     },
     "Terminator Resistance PS4": {
       "igdb_id": 122611,
@@ -58766,7 +58766,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1s30.jpg",
       "rating": 69.9,
-      "rating_count": 65
+      "rating_count": 66
     },
     "Terra Trilogy": {
       "igdb_id": 143771,
@@ -58832,7 +58832,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaamg.jpg",
       "rating": 82.4,
-      "rating_count": 1072
+      "rating_count": 1073
     },
     "Terraria PS4": {
       "igdb_id": 1879,
@@ -58846,7 +58846,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaamg.jpg",
       "rating": 82.4,
-      "rating_count": 1072
+      "rating_count": 1073
     },
     "Tesla Force": {
       "igdb_id": 124029,
@@ -59329,7 +59329,7 @@ var igdbMetadata = {
       "popularity": 6.4799269536e-05,
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaare.jpg",
-      "rating": 85.1,
+      "rating": 84.7,
       "rating_count": 559
     },
     "The Binding of Isaac Rebirth PS4": {
@@ -59343,7 +59343,7 @@ var igdbMetadata = {
       "popularity": 6.4799269536e-05,
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaare.jpg",
-      "rating": 85.1,
+      "rating": 84.7,
       "rating_count": 559
     },
     "The Bit Trip": {
@@ -60155,8 +60155,8 @@ var igdbMetadata = {
       "popularity": 5.890842685e-06,
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co23c1.jpg",
-      "rating": 62.6,
-      "rating_count": 5
+      "rating": 61.7,
+      "rating_count": 6
     },
     "The DioField Chronicle": {
       "igdb_id": 194209,
@@ -60718,7 +60718,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobyi6.jpg",
       "rating": 70.3,
-      "rating_count": 400
+      "rating_count": 401
     },
     "The Forest PS4": {
       "igdb_id": 7504,
@@ -60732,7 +60732,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobyi6.jpg",
       "rating": 70.3,
-      "rating_count": 400
+      "rating_count": 401
     },
     "The Forgotten City": {
       "igdb_id": 103320,
@@ -61640,7 +61640,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5ziw.jpg",
       "rating": 90.4,
-      "rating_count": 1844
+      "rating_count": 1846
     },
     "The Last of Us Remastered": {
       "igdb_id": 6036,
@@ -62716,7 +62716,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3h3l.jpg",
       "rating": 72.9,
-      "rating_count": 661
+      "rating_count": 662
     },
     "The Sims 4 PS4": {
       "igdb_id": 3212,
@@ -62730,7 +62730,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3h3l.jpg",
       "rating": 72.9,
-      "rating_count": 661
+      "rating_count": 662
     },
     "The Sinking City": {
       "igdb_id": 18225,
@@ -63623,7 +63623,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaarl.jpg",
       "rating": 93.8,
-      "rating_count": 5566
+      "rating_count": 5567
     },
     "The Witcher 3 Wild Hunt Complete Edition": {
       "igdb_id": 119402,
@@ -63665,7 +63665,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaarl.jpg",
       "rating": 93.8,
-      "rating_count": 5566
+      "rating_count": 5567
     },
     "The Witness": {
       "igdb_id": 5601,
@@ -68617,7 +68617,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4bzv.jpg",
       "rating": 80.7,
-      "rating_count": 401
+      "rating_count": 402
     },
     "Vampire Survivors PS4": {
       "igdb_id": 186725,
@@ -68631,7 +68631,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4bzv.jpg",
       "rating": 80.7,
-      "rating_count": 401
+      "rating_count": 402
     },
     "Vampire The Masquerade Coteries of New York": {
       "igdb_id": 119225,
@@ -69839,7 +69839,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2p5w.jpg",
       "rating": 73.1,
-      "rating_count": 1173
+      "rating_count": 1175
     },
     "Watch Dogs 2 Gold Edition": {
       "igdb_id": 42901,
@@ -69919,7 +69919,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2p5w.jpg",
       "rating": 73.1,
-      "rating_count": 1173
+      "rating_count": 1175
     },
     "Watch_Dogs 2": {
       "igdb_id": 19441,
@@ -69933,7 +69933,7 @@ var igdbMetadata = {
       "popularity_calculated_at": 1796084686,
       "cover_url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2p3j.jpg",
       "rating": 76.4,
-      "rating_count": 752
+      "rating_count": 753
     },
     "We Are Doomed": {
       "igdb_id": 20894,
