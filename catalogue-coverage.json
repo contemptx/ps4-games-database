@@ -1,20 +1,20 @@
 {
-  "as_of": "2026-12-01",
-  "reference_fetched_at": "2026-12-01T03:43:49.766357+00:00",
+  "as_of": "2026-12-02",
+  "reference_fetched_at": "2026-12-02T03:40:27.381900+00:00",
   "policy": "IGDB reference identities with a PS4 or original PS VR release dated on or before the snapshot date. Main games, standalone expansions, ports, remakes, remasters and expanded games are included. Explicit edition parents and reviewed duplicate-ID aliases count once. DLC, updates, bundles, episodes, seasons, mods and forks are excluded. Future, undated and explicitly unreleased records are excluded; partial dates qualify only after the end of their stated period. This is a third-party reference, not Sony's official total. An unmatched ID is a candidate gap, not proof that a game is missing. Regional variants do not increase the unique-title count.",
   "summary": {
     "catalogue_unique_identities": 5360,
-    "reference_unique_games": 13336,
+    "reference_unique_games": 13339,
     "reference_matches": 4138,
-    "reference_gaps": 9198,
+    "reference_gaps": 9201,
     "matches_with_labelled_base": 3679,
     "local_ps4_or_psvr_reference": 4197,
     "local_without_ps4_reference": 1155,
     "local_identities_without_igdb": 8,
     "local_outside_dated_benchmark": 1222,
     "excluded_reference_records": {
-      "future_undated_or_unreleased_date": 786,
-      "out_of_scope_type": 5396,
+      "future_undated_or_unreleased_date": 783,
+      "out_of_scope_type": 5398,
       "unreleased_status": 317,
       "unresolved_edition_parent": 12
     }
@@ -61111,6 +61111,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 307779,
+      "name": "Cthulhu Mythos ADV The Isle Of Ubohoth",
+      "url": "https://www.igdb.com/games/cthulhu-mythos-adv-the-isle-of-ubohoth",
+      "game_type": "main_game",
+      "reference_ids": [
+        307779
+      ],
+      "reference_regions": [
+        "JPN"
+      ],
+      "first_ps4_release": "2025-10-09",
+      "release_date_label": "Oct 09, 2025",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 203966,
       "name": "Cube Decider",
       "url": "https://www.igdb.com/games/cube-decider",
@@ -118990,7 +119009,7 @@
     },
     {
       "canonical_id": 323700,
-      "name": "I am an Air Traffic Controller: Airport Hero Centrair - 20th Anniversary",
+      "name": "I Am an Air Traffic Controller: Airport Hero Centrair - 20th Anniversary",
       "url": "https://www.igdb.com/games/i-am-an-air-traffic-controller-airport-hero-centrair-20th-anniversary",
       "game_type": "main_game",
       "reference_ids": [
@@ -119009,7 +119028,7 @@
     },
     {
       "canonical_id": 99968,
-      "name": "I am an Air Traffic Controller: Airport Hero Haneda",
+      "name": "I Am an Air Traffic Controller: Airport Hero Haneda",
       "url": "https://www.igdb.com/games/i-am-an-air-traffic-controller-airport-hero-haneda",
       "game_type": "main_game",
       "reference_ids": [
@@ -119909,6 +119928,25 @@
       ],
       "first_ps4_release": "2025-06-03",
       "release_date_label": "Jun 03, 2025",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 297597,
+      "name": "Idle Breaker",
+      "url": "https://www.igdb.com/games/idle-breaker",
+      "game_type": "main_game",
+      "reference_ids": [
+        297597
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-11-27",
+      "release_date_label": "Nov 27, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -153201,6 +153239,25 @@
       ],
       "first_ps4_release": "2021-04-28",
       "release_date_label": "Apr 28, 2021",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 326858,
+      "name": "Mombo Combo Legacy",
+      "url": "https://www.igdb.com/games/mombo-combo-legacy",
+      "game_type": "main_game",
+      "reference_ids": [
+        326858
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-02",
+      "release_date_label": "Dec 02, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -283851,8 +283908,8 @@
       "reference_regions": [
         "WORLD"
       ],
-      "first_ps4_release": "2026-04-23",
-      "release_date_label": "Apr 23, 2026",
+      "first_ps4_release": "2026-04-24",
+      "release_date_label": "Apr 24, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -302365,7 +302422,7 @@
       ]
     }
   ],
-  "updated_at": "2026-12-01T03:43:50.426445+00:00",
+  "updated_at": "2026-12-02T03:40:28.027294+00:00",
   "regions": {
     "summary": {
       "links": 45403,
