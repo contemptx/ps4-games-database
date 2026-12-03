@@ -1,20 +1,20 @@
 {
-  "as_of": "2026-12-02",
-  "reference_fetched_at": "2026-12-02T03:40:27.381900+00:00",
+  "as_of": "2026-12-03",
+  "reference_fetched_at": "2026-12-03T03:41:12.372160+00:00",
   "policy": "IGDB reference identities with a PS4 or original PS VR release dated on or before the snapshot date. Main games, standalone expansions, ports, remakes, remasters and expanded games are included. Explicit edition parents and reviewed duplicate-ID aliases count once. DLC, updates, bundles, episodes, seasons, mods and forks are excluded. Future, undated and explicitly unreleased records are excluded; partial dates qualify only after the end of their stated period. This is a third-party reference, not Sony's official total. An unmatched ID is a candidate gap, not proof that a game is missing. Regional variants do not increase the unique-title count.",
   "summary": {
     "catalogue_unique_identities": 5360,
-    "reference_unique_games": 13339,
+    "reference_unique_games": 13344,
     "reference_matches": 4138,
-    "reference_gaps": 9201,
+    "reference_gaps": 9206,
     "matches_with_labelled_base": 3679,
     "local_ps4_or_psvr_reference": 4197,
     "local_without_ps4_reference": 1155,
     "local_identities_without_igdb": 8,
     "local_outside_dated_benchmark": 1222,
     "excluded_reference_records": {
-      "future_undated_or_unreleased_date": 783,
-      "out_of_scope_type": 5398,
+      "future_undated_or_unreleased_date": 780,
+      "out_of_scope_type": 5403,
       "unreleased_status": 317,
       "unresolved_edition_parent": 12
     }
@@ -37712,7 +37712,7 @@
         165390
       ],
       "reference_regions": [
-        "USA"
+        "WORLD"
       ],
       "first_ps4_release": "2023-11-02",
       "release_date_label": "Nov 02, 2023",
@@ -63870,6 +63870,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 7842,
+      "name": "Danganronpa: Trigger Happy Havoc",
+      "url": "https://www.igdb.com/games/danganronpa-trigger-happy-havoc",
+      "game_type": "main_game",
+      "reference_ids": [
+        7842
+      ],
+      "reference_regions": [
+        "USA"
+      ],
+      "first_ps4_release": "2017-03-14",
+      "release_date_label": "Mar 14, 2017",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 133673,
       "name": "Danger Scavenger",
       "url": "https://www.igdb.com/games/danger-scavenger",
@@ -82011,9 +82030,11 @@
       "url": "https://www.igdb.com/games/elea",
       "game_type": "main_game",
       "reference_ids": [
-        17469
+        17469,
+        432516
       ],
       "reference_regions": [
+        "USA",
         "WORLD"
       ],
       "first_ps4_release": "2019-07-25",
@@ -87203,6 +87224,25 @@
       ],
       "first_ps4_release": "2023-12-07",
       "release_date_label": "Dec 07, 2023",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 188897,
+      "name": "Fall Up",
+      "url": "https://www.igdb.com/games/fall-up",
+      "game_type": "main_game",
+      "reference_ids": [
+        188897
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-03",
+      "release_date_label": "Dec 03, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -116096,6 +116136,25 @@
       "package_regions": [
         "USA"
       ],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 401400,
+      "name": "Hood Bound",
+      "url": "https://www.igdb.com/games/hood-bound",
+      "game_type": "main_game",
+      "reference_ids": [
+        401400
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-02-14",
+      "release_date_label": "Feb 14, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
       "base_regions": [],
       "has_labelled_base": false
     },
@@ -254179,6 +254238,26 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 405156,
+      "name": "Thief: The Dark Project Remastered",
+      "url": "https://www.igdb.com/games/thief-the-dark-project-remastered",
+      "game_type": "remaster",
+      "reference_ids": [
+        405156,
+        428721
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-03",
+      "release_date_label": "Dec 03, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 10232,
       "name": "Thimbleweed Park",
       "url": "https://www.igdb.com/games/thimbleweed-park",
@@ -255065,6 +255144,25 @@
         "USA"
       ],
       "has_labelled_base": true
+    },
+    {
+      "canonical_id": 334695,
+      "name": "Thysiastery",
+      "url": "https://www.igdb.com/games/thysiastery",
+      "game_type": "main_game",
+      "reference_ids": [
+        334695
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-03",
+      "release_date_label": "Dec 03, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
     },
     {
       "canonical_id": 33900,
@@ -302422,7 +302520,7 @@
       ]
     }
   ],
-  "updated_at": "2026-12-02T03:40:28.027294+00:00",
+  "updated_at": "2026-12-03T03:41:13.029743+00:00",
   "regions": {
     "summary": {
       "links": 45403,
