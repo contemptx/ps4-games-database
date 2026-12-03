@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T03:37:46.125183+00:00",
+  "updated_at": "2026-12-03T03:38:20.662377+00:00",
   "records": [
     {
       "name": ".hack//Infection PS2-PS4 Ported",
@@ -3452,16 +3452,6 @@
     },
     {
       "name": "Catan VR PS4",
-      "status": "unmatched",
-      "candidate_ids": []
-    },
-    {
-      "name": "Catherine Full Body Digital Deluxe Edition",
-      "status": "unmatched",
-      "candidate_ids": []
-    },
-    {
-      "name": "Catherine Full Body Digital Deluxe Edition PS4",
       "status": "unmatched",
       "candidate_ids": []
     },
