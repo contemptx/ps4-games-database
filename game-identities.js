@@ -1,9 +1,9 @@
 var gameIdentities = {
   "schema_version": 2,
-  "updated_at": "2026-12-02T03:38:58.667669+00:00",
+  "updated_at": "2026-12-03T03:39:38.010850+00:00",
   "source": "IGDB and reviewed source identities",
   "policy": "Count identified game identities once, following explicit IGDB edition version_parent links and reviewed duplicate-ID aliases. Standalone expansions, remakes and remasters remain distinct. Source-reviewed games lacking a reliable IGDB match use explicit local identities. DLC, non-standalone expansions, collections, mods, demos, prototypes, utilities and passive video experiences are separate. Ambiguous source titles are excluded pending confirmation. This is a title identity count, not a download availability or package-content guarantee.",
-  "input_sha256": "a0b31e1f6cae3de3fde009cb2505c999f4bc427016bf3ee9314dd82b1059effe",
+  "input_sha256": "31bee04d5bb1162dd5b42313fa889bbdcb53e11a95a315771d62acb2f51c464b",
   "summary": {
     "visible_listings": 6264,
     "identified_unique_games": 5360,
@@ -10583,7 +10583,7 @@ var gameIdentities = {
       "game_type": "expanded_game",
       "match_method": "Reviewed: Edition label",
       "url": "https://www.igdb.com/games/catherine-full-body",
-      "input_igdb_id": null,
+      "input_igdb_id": 432536,
       "source_urls": [
         "https://dlpsgame.com/catherine-full-body-ps4-pkg/",
         "https://www.superpsx.com/catherine-full-body-digital-deluxe-edition-ps4-pkg/"
