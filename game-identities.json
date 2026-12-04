@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-03T03:39:38.010850+00:00",
+  "updated_at": "2026-12-04T03:33:34.377593+00:00",
   "source": "IGDB and reviewed source identities",
   "policy": "Count identified game identities once, following explicit IGDB edition version_parent links and reviewed duplicate-ID aliases. Standalone expansions, remakes and remasters remain distinct. Source-reviewed games lacking a reliable IGDB match use explicit local identities. DLC, non-standalone expansions, collections, mods, demos, prototypes, utilities and passive video experiences are separate. Ambiguous source titles are excluded pending confirmation. This is a title identity count, not a download availability or package-content guarantee.",
   "input_sha256": "31bee04d5bb1162dd5b42313fa889bbdcb53e11a95a315771d62acb2f51c464b",
@@ -22677,7 +22677,7 @@
       "status": "identified",
       "igdb_id": 1353,
       "canonical_id": 1353,
-      "canonical_name": "flOw",
+      "canonical_name": "Flow",
       "game_type": "main_game",
       "match_method": "Existing unique PS4 title/alias match",
       "url": "https://www.igdb.com/games/flow",
