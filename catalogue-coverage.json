@@ -1,20 +1,20 @@
 {
-  "as_of": "2026-12-03",
-  "reference_fetched_at": "2026-12-03T03:41:12.372160+00:00",
+  "as_of": "2026-12-04",
+  "reference_fetched_at": "2026-12-04T03:35:08.277368+00:00",
   "policy": "IGDB reference identities with a PS4 or original PS VR release dated on or before the snapshot date. Main games, standalone expansions, ports, remakes, remasters and expanded games are included. Explicit edition parents and reviewed duplicate-ID aliases count once. DLC, updates, bundles, episodes, seasons, mods and forks are excluded. Future, undated and explicitly unreleased records are excluded; partial dates qualify only after the end of their stated period. This is a third-party reference, not Sony's official total. An unmatched ID is a candidate gap, not proof that a game is missing. Regional variants do not increase the unique-title count.",
   "summary": {
     "catalogue_unique_identities": 5360,
-    "reference_unique_games": 13344,
+    "reference_unique_games": 13346,
     "reference_matches": 4138,
-    "reference_gaps": 9206,
+    "reference_gaps": 9208,
     "matches_with_labelled_base": 3679,
     "local_ps4_or_psvr_reference": 4197,
     "local_without_ps4_reference": 1155,
     "local_identities_without_igdb": 8,
     "local_outside_dated_benchmark": 1222,
     "excluded_reference_records": {
-      "future_undated_or_unreleased_date": 780,
-      "out_of_scope_type": 5403,
+      "future_undated_or_unreleased_date": 779,
+      "out_of_scope_type": 5422,
       "unreleased_status": 317,
       "unresolved_edition_parent": 12
     }
@@ -25792,7 +25792,8 @@
         228542,
         248296,
         249258,
-        263370
+        263370,
+        263511
       ],
       "reference_regions": [
         "WORLD"
@@ -42398,6 +42399,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 371707,
+      "name": "Breath of Life",
+      "url": "https://www.igdb.com/games/breath-of-life",
+      "game_type": "main_game",
+      "reference_ids": [
+        371707
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-04",
+      "release_date_label": "Dec 04, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 89326,
       "name": "Breathedge",
       "url": "https://www.igdb.com/games/breathedge",
@@ -48897,7 +48917,7 @@
     },
     {
       "canonical_id": 41958,
-      "name": "Castle of no Escape",
+      "name": "Castle of No Escape",
       "url": "https://www.igdb.com/games/castle-of-no-escape",
       "game_type": "main_game",
       "reference_ids": [
@@ -69752,7 +69772,8 @@
         37213,
         52887,
         82386,
-        132151
+        132151,
+        165853
       ],
       "reference_regions": [
         "EUR",
@@ -69846,7 +69867,8 @@
       "game_type": "remake",
       "reference_ids": [
         119257,
-        136059
+        136059,
+        136110
       ],
       "reference_regions": [
         "WORLD"
@@ -80256,7 +80278,8 @@
       "url": "https://www.igdb.com/games/ea-sports-ufc-2",
       "game_type": "main_game",
       "reference_ids": [
-        19918
+        19918,
+        89842
       ],
       "reference_regions": [
         "EUR",
@@ -93315,7 +93338,7 @@
     },
     {
       "canonical_id": 1353,
-      "name": "flOw",
+      "name": "Flow",
       "url": "https://www.igdb.com/games/flow",
       "game_type": "main_game",
       "reference_ids": [
@@ -122160,9 +122183,7 @@
       "url": "https://www.igdb.com/games/insurgency-sandstorm",
       "game_type": "main_game",
       "reference_ids": [
-        18088,
-        169171,
-        169172
+        18088
       ],
       "reference_regions": [
         "WORLD"
@@ -127761,6 +127782,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 398286,
+      "name": "Karaoke@DAM for PlayStation 4",
+      "url": "https://www.igdb.com/games/karaoke-at-dam-for-playstation-4",
+      "game_type": "main_game",
+      "reference_ids": [
+        398286
+      ],
+      "reference_regions": [
+        "JPN"
+      ],
+      "first_ps4_release": "2016-11-25",
+      "release_date_label": "Nov 25, 2016",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 307796,
       "name": "Karate Survivor",
       "url": "https://www.igdb.com/games/karate-survivor",
@@ -133339,6 +133379,25 @@
         "USA"
       ],
       "has_labelled_base": true
+    },
+    {
+      "canonical_id": 407730,
+      "name": "LarsGadiel",
+      "url": "https://www.igdb.com/games/larsgadiel",
+      "game_type": "main_game",
+      "reference_ids": [
+        407730
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-04",
+      "release_date_label": "Dec 04, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
     },
     {
       "canonical_id": 22362,
@@ -152870,14 +152929,15 @@
       "game_type": "main_game",
       "reference_ids": [
         188661,
+        196514,
         196516
       ],
       "reference_regions": [
         "USA",
         "WORLD"
       ],
-      "first_ps4_release": "2022-04-05",
-      "release_date_label": "Apr 05, 2022",
+      "first_ps4_release": "2022-04-01",
+      "release_date_label": "Apr 01, 2022",
       "catalogued": true,
       "listings": [
         "MLB The Show 22"
@@ -153887,11 +153947,13 @@
       "url": "https://www.igdb.com/games/monster-energy-supercross-the-official-videogame",
       "game_type": "main_game",
       "reference_ids": [
-        74500
+        74500,
+        175533
       ],
       "reference_regions": [
         "EUR",
-        "USA"
+        "USA",
+        "WORLD"
       ],
       "first_ps4_release": "2018-02-13",
       "release_date_label": "Feb 13, 2018",
@@ -153957,13 +154019,14 @@
       "url": "https://www.igdb.com/games/monster-energy-supercross-the-official-videogame-4",
       "game_type": "main_game",
       "reference_ids": [
-        141241
+        141241,
+        164689
       ],
       "reference_regions": [
         "WORLD"
       ],
-      "first_ps4_release": "2021-03-11",
-      "release_date_label": "Mar 11, 2021",
+      "first_ps4_release": "2021-03-08",
+      "release_date_label": "Mar 08, 2021",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -153976,13 +154039,14 @@
       "url": "https://www.igdb.com/games/monster-energy-supercross-the-official-videogame-5",
       "game_type": "main_game",
       "reference_ids": [
-        182481
+        182481,
+        196512
       ],
       "reference_regions": [
         "WORLD"
       ],
-      "first_ps4_release": "2022-03-17",
-      "release_date_label": "Mar 17, 2022",
+      "first_ps4_release": "2022-03-14",
+      "release_date_label": "Mar 14, 2022",
       "catalogued": true,
       "listings": [
         "Monster Energy Supercross The Official Videogame 5"
@@ -154486,7 +154550,7 @@
       "canonical_id": 27975,
       "name": "Monster Slayers",
       "url": "https://www.igdb.com/games/monster-slayers",
-      "game_type": "main_game",
+      "game_type": "remake",
       "reference_ids": [
         27975
       ],
@@ -154766,25 +154830,6 @@
       ],
       "first_ps4_release": "2022-08-26",
       "release_date_label": "Aug 26, 2022",
-      "catalogued": false,
-      "listings": [],
-      "package_regions": [],
-      "base_regions": [],
-      "has_labelled_base": false
-    },
-    {
-      "canonical_id": 36749,
-      "name": "Monument Valley II",
-      "url": "https://www.igdb.com/games/monument-valley-ii",
-      "game_type": "main_game",
-      "reference_ids": [
-        36749
-      ],
-      "reference_regions": [
-        "WORLD"
-      ],
-      "first_ps4_release": "2025-04-15",
-      "release_date_label": "Apr 15, 2025",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -160116,12 +160161,10 @@
       "url": "https://www.igdb.com/games/n-plus-plus",
       "game_type": "main_game",
       "reference_ids": [
-        8750,
-        81203
+        8750
       ],
       "reference_regions": [
-        "USA",
-        "WORLD"
+        "USA"
       ],
       "first_ps4_release": "2015-07-28",
       "release_date_label": "Jul 28, 2015",
@@ -160137,6 +160180,25 @@
         "EUR"
       ],
       "has_labelled_base": true
+    },
+    {
+      "canonical_id": 81203,
+      "name": "N++: Ultimate Edition",
+      "url": "https://www.igdb.com/games/n-plus-plus-ultimate-edition",
+      "game_type": "expanded_game",
+      "reference_ids": [
+        81203
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2018-01-11",
+      "release_date_label": "Jan 11, 2018",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
     },
     {
       "canonical_id": 402057,
@@ -172428,9 +172490,11 @@
       "url": "https://www.igdb.com/games/overpass--1",
       "game_type": "main_game",
       "reference_ids": [
-        117886
+        117886,
+        165864
       ],
       "reference_regions": [
+        "USA",
         "WORLD"
       ],
       "first_ps4_release": "2020-02-27",
@@ -180698,31 +180762,13 @@
       "has_labelled_base": false
     },
     {
-      "canonical_id": 18829,
-      "name": "Planet Coaster",
-      "url": "https://www.igdb.com/games/planet-coaster--1",
-      "game_type": "main_game",
-      "reference_ids": [
-        164575
-      ],
-      "reference_regions": [
-        "WORLD"
-      ],
-      "first_ps4_release": "2020-11-12",
-      "release_date_label": "Nov 12, 2020",
-      "catalogued": false,
-      "listings": [],
-      "package_regions": [],
-      "base_regions": [],
-      "has_labelled_base": false
-    },
-    {
       "canonical_id": 125627,
       "name": "Planet Coaster: Console Edition",
       "url": "https://www.igdb.com/games/planet-coaster-console-edition",
       "game_type": "port",
       "reference_ids": [
         125627,
+        164575,
         164679
       ],
       "reference_regions": [
@@ -196364,7 +196410,8 @@
       "url": "https://www.igdb.com/games/ride-3",
       "game_type": "main_game",
       "reference_ids": [
-        103497
+        103497,
+        118750
       ],
       "reference_regions": [
         "WORLD"
@@ -211172,7 +211219,7 @@
       "canonical_id": 370245,
       "name": "Shirokoi Sakura Gram",
       "url": "https://www.igdb.com/games/shirokoi-sakura-gram",
-      "game_type": "main_game",
+      "game_type": "standalone_expansion",
       "reference_ids": [
         370245
       ],
@@ -231913,7 +231960,7 @@
       "canonical_id": 151652,
       "name": "Super Zangyura",
       "url": "https://www.igdb.com/games/super-zangyura",
-      "game_type": "main_game",
+      "game_type": "remaster",
       "reference_ids": [
         151652
       ],
@@ -236567,6 +236614,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 262937,
+      "name": "Technocide",
+      "url": "https://www.igdb.com/games/technocide",
+      "game_type": "main_game",
+      "reference_ids": [
+        262937
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-01",
+      "release_date_label": "Dec 01, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 291318,
       "name": "Technotopia",
       "url": "https://www.igdb.com/games/technotopia",
@@ -236648,8 +236714,7 @@
       "url": "https://www.igdb.com/games/teenage-mutant-ninja-turtles-mutants-unleashed",
       "game_type": "main_game",
       "reference_ids": [
-        289562,
-        320674
+        289562
       ],
       "reference_regions": [
         "WORLD"
@@ -239300,25 +239365,6 @@
       ],
       "first_ps4_release": "2019-07-30",
       "release_date_label": "Jul 30, 2019",
-      "catalogued": false,
-      "listings": [],
-      "package_regions": [],
-      "base_regions": [],
-      "has_labelled_base": false
-    },
-    {
-      "canonical_id": 147715,
-      "name": "The Blizzard 30-Year Celebration Collection",
-      "url": "https://www.igdb.com/games/the-blizzard-30-year-celebration-collection",
-      "game_type": "main_game",
-      "reference_ids": [
-        147715
-      ],
-      "reference_regions": [
-        "USA"
-      ],
-      "first_ps4_release": "2021-02-20",
-      "release_date_label": "Feb 20, 2021",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -246581,10 +246627,10 @@
         15431
       ],
       "reference_regions": [
-        "WORLD"
+        "USA"
       ],
-      "first_ps4_release": "2016-05-02",
-      "release_date_label": "May 02, 2016",
+      "first_ps4_release": "2016-05-03",
+      "release_date_label": "May 03, 2016",
       "catalogued": true,
       "listings": [
         "The King of Fighters 2000"
@@ -258300,6 +258346,7 @@
       "game_type": "main_game",
       "reference_ids": [
         282959,
+        292137,
         293925
       ],
       "reference_regions": [
@@ -280422,7 +280469,8 @@
       "game_type": "main_game",
       "reference_ids": [
         135554,
-        146164
+        146164,
+        164748
       ],
       "reference_regions": [
         "WORLD"
@@ -289411,8 +289459,6 @@
       "reason": "No PS4/PS VR reference match; platform/conversion review needed",
       "url": "https://www.igdb.com/games/creatures--4",
       "platforms": [
-        "PC (Microsoft Windows)",
-        "Mac",
         "PlayStation",
         "Game Boy Advance"
       ],
@@ -296942,6 +296988,7 @@
       "platforms": [
         "Xbox",
         "Nintendo GameCube",
+        "Wii",
         "PC (Microsoft Windows)",
         "Mac",
         "PlayStation 2"
@@ -302011,7 +302058,6 @@
       "reason": "No PS4/PS VR reference match; platform/conversion review needed",
       "url": "https://www.igdb.com/games/world-war-zero-ironstorm",
       "platforms": [
-        "PC (Microsoft Windows)",
         "PlayStation 2"
       ],
       "listings": [
@@ -302520,7 +302566,7 @@
       ]
     }
   ],
-  "updated_at": "2026-12-03T03:41:13.029743+00:00",
+  "updated_at": "2026-12-04T03:35:09.141353+00:00",
   "regions": {
     "summary": {
       "links": 45403,
