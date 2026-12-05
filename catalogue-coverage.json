@@ -1,21 +1,21 @@
 {
-  "as_of": "2026-12-04",
-  "reference_fetched_at": "2026-12-04T03:35:08.277368+00:00",
+  "as_of": "2026-12-05",
+  "reference_fetched_at": "2026-12-05T03:33:28.420080+00:00",
   "policy": "IGDB reference identities with a PS4 or original PS VR release dated on or before the snapshot date. Main games, standalone expansions, ports, remakes, remasters and expanded games are included. Explicit edition parents and reviewed duplicate-ID aliases count once. DLC, updates, bundles, episodes, seasons, mods and forks are excluded. Future, undated and explicitly unreleased records are excluded; partial dates qualify only after the end of their stated period. This is a third-party reference, not Sony's official total. An unmatched ID is a candidate gap, not proof that a game is missing. Regional variants do not increase the unique-title count.",
   "summary": {
     "catalogue_unique_identities": 5360,
-    "reference_unique_games": 13346,
-    "reference_matches": 4138,
-    "reference_gaps": 9208,
-    "matches_with_labelled_base": 3679,
+    "reference_unique_games": 13354,
+    "reference_matches": 4139,
+    "reference_gaps": 9215,
+    "matches_with_labelled_base": 3680,
     "local_ps4_or_psvr_reference": 4197,
     "local_without_ps4_reference": 1155,
     "local_identities_without_igdb": 8,
-    "local_outside_dated_benchmark": 1222,
+    "local_outside_dated_benchmark": 1221,
     "excluded_reference_records": {
-      "future_undated_or_unreleased_date": 779,
-      "out_of_scope_type": 5422,
-      "unreleased_status": 317,
+      "future_undated_or_unreleased_date": 781,
+      "out_of_scope_type": 5449,
+      "unreleased_status": 314,
       "unresolved_edition_parent": 12
     }
   },
@@ -8098,7 +8098,7 @@
       "canonical_id": 312089,
       "name": "Aero The Acro-Bat 2",
       "url": "https://www.igdb.com/games/aero-the-acro-bat-2--1",
-      "game_type": "remaster",
+      "game_type": "port",
       "reference_ids": [
         312089
       ],
@@ -21295,7 +21295,7 @@
       "canonical_id": 200943,
       "name": "Arcade Archives: Pro Tennis World Court",
       "url": "https://www.igdb.com/games/arcade-archives-pro-tennis-world-court",
-      "game_type": "main_game",
+      "game_type": "port",
       "reference_ids": [
         200943
       ],
@@ -28263,7 +28263,8 @@
       "url": "https://www.igdb.com/games/atelier-lydie-and-suelle-the-alchemists-and-the-mysterious-paintings",
       "game_type": "main_game",
       "reference_ids": [
-        36814
+        36814,
+        414662
       ],
       "reference_regions": [
         "EUR",
@@ -68971,13 +68972,14 @@
       "game_type": "main_game",
       "reference_ids": [
         153054,
+        176791,
         270470
       ],
       "reference_regions": [
         "WORLD"
       ],
-      "first_ps4_release": "2021-10-15",
-      "release_date_label": "Oct 15, 2021",
+      "first_ps4_release": "2021-10-13",
+      "release_date_label": "Oct 13, 2021",
       "catalogued": true,
       "listings": [
         "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles"
@@ -71510,9 +71512,11 @@
         133301,
         136248,
         139955,
-        146133
+        146133,
+        164796
       ],
       "reference_regions": [
+        "USA",
         "WORLD"
       ],
       "first_ps4_release": "2020-11-03",
@@ -73194,7 +73198,8 @@
       "url": "https://www.igdb.com/games/dodonpachi-dai-ou-jou-re-incarnation",
       "game_type": "expanded_game",
       "reference_ids": [
-        262133
+        262133,
+        413713
       ],
       "reference_regions": [
         "JPN"
@@ -105156,6 +105161,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 277008,
+      "name": "Gran Carismo",
+      "url": "https://www.igdb.com/games/gran-carismo",
+      "game_type": "main_game",
+      "reference_ids": [
+        277008
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-04-03",
+      "release_date_label": "Apr 03, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 101006,
       "name": "Gran Turismo 7",
       "url": "https://www.igdb.com/games/gran-turismo-7",
@@ -106369,7 +106393,8 @@
       "url": "https://www.igdb.com/games/gravity-rush-remastered",
       "game_type": "remaster",
       "reference_ids": [
-        12529
+        12529,
+        205265
       ],
       "reference_regions": [
         "EUR",
@@ -107131,10 +107156,10 @@
       "has_labelled_base": false
     },
     {
-      "canonical_id": 5390,
-      "name": "Ground Zero: Texas",
-      "url": "https://www.igdb.com/games/ground-zero-texas",
-      "game_type": "main_game",
+      "canonical_id": 187759,
+      "name": "Ground Zero: Texas - Nuclear Edition",
+      "url": "https://www.igdb.com/games/ground-zero-texas-nuclear-edition",
+      "game_type": "remaster",
       "reference_ids": [
         187759
       ],
@@ -124484,25 +124509,6 @@
       "has_labelled_base": false
     },
     {
-      "canonical_id": 10472,
-      "name": "Jet Car Stunts",
-      "url": "https://www.igdb.com/games/jet-car-stunts",
-      "game_type": "main_game",
-      "reference_ids": [
-        10472
-      ],
-      "reference_regions": [
-        "WORLD"
-      ],
-      "first_ps4_release": "2015-12-31",
-      "release_date_label": "Q4 2015",
-      "catalogued": false,
-      "listings": [],
-      "package_regions": [],
-      "base_regions": [],
-      "has_labelled_base": false
-    },
-    {
       "canonical_id": 322423,
       "name": "Jet Combat: Cats vs. Dogs Military Simulator",
       "url": "https://www.igdb.com/games/jet-combat-cats-vs-dogs-military-simulator",
@@ -125963,7 +125969,9 @@
       "url": "https://www.igdb.com/games/jujutsu-kaisen-cursed-clash",
       "game_type": "main_game",
       "reference_ids": [
-        255396
+        255396,
+        276324,
+        276325
       ],
       "reference_regions": [
         "WORLD"
@@ -126963,6 +126971,25 @@
       "listings": [
         "Just Deal With It"
       ],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 32899,
+      "name": "Just Deserts",
+      "url": "https://www.igdb.com/games/just-deserts",
+      "game_type": "main_game",
+      "reference_ids": [
+        32899
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-03-27",
+      "release_date_label": "Mar 27, 2026",
+      "catalogued": false,
+      "listings": [],
       "package_regions": [],
       "base_regions": [],
       "has_labelled_base": false
@@ -131667,6 +131694,7 @@
       "game_type": "main_game",
       "reference_ids": [
         34218,
+        112301,
         165900
       ],
       "reference_regions": [
@@ -143956,7 +143984,7 @@
       "game_type": "main_game",
       "reference_ids": [
         46800,
-        165854
+        135960
       ],
       "reference_regions": [
         "JPN",
@@ -145393,6 +145421,25 @@
       ],
       "first_ps4_release": "2026-05-03",
       "release_date_label": "May 03, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 404742,
+      "name": "Mash Motion: Swimming Surge",
+      "url": "https://www.igdb.com/games/mash-motion-swimming-surge",
+      "game_type": "main_game",
+      "reference_ids": [
+        404742
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-06-01",
+      "release_date_label": "Jun 01, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -159914,6 +159961,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 212005,
+      "name": "Mystic Gate",
+      "url": "https://www.igdb.com/games/mystic-gate",
+      "game_type": "main_game",
+      "reference_ids": [
+        212005
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2023-09-13",
+      "release_date_label": "Sep 13, 2023",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 342150,
       "name": "Mystic Pathways",
       "url": "https://www.igdb.com/games/mystic-pathways",
@@ -163505,6 +163571,31 @@
       "has_labelled_base": true
     },
     {
+      "canonical_id": 215620,
+      "name": "New Joe & Mac: Caveman Ninja",
+      "url": "https://www.igdb.com/games/new-joe-and-mac-caveman-ninja",
+      "game_type": "remake",
+      "reference_ids": [
+        215620
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2022-11-24",
+      "release_date_label": "Nov 24, 2022",
+      "catalogued": true,
+      "listings": [
+        "New Joe and Mac Caveman Ninja"
+      ],
+      "package_regions": [
+        "EUR"
+      ],
+      "base_regions": [
+        "EUR"
+      ],
+      "has_labelled_base": true
+    },
+    {
       "canonical_id": 193241,
       "name": "New Lands",
       "url": "https://www.igdb.com/games/new-lands",
@@ -166251,11 +166342,13 @@
       "url": "https://www.igdb.com/games/no-straight-roads",
       "game_type": "main_game",
       "reference_ids": [
-        114783
+        114783,
+        166225
       ],
       "reference_regions": [
         "EUR",
-        "USA"
+        "USA",
+        "WORLD"
       ],
       "first_ps4_release": "2020-08-24",
       "release_date_label": "Aug 24, 2020",
@@ -192086,6 +192179,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 418776,
+      "name": "RayStorm Neo-HD",
+      "url": "https://www.igdb.com/games/raystorm-neo-hd",
+      "game_type": "remaster",
+      "reference_ids": [
+        418776
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2023-06-30",
+      "release_date_label": "Jun 30, 2023",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 86041,
       "name": "Razed",
       "url": "https://www.igdb.com/games/razed",
@@ -192563,6 +192675,25 @@
       ],
       "first_ps4_release": "2023-07-07",
       "release_date_label": "Jul 07, 2023",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 103224,
+      "name": "Realm Royale Reforged",
+      "url": "https://www.igdb.com/games/realm-royale-reforged--1",
+      "game_type": "main_game",
+      "reference_ids": [
+        103224
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2018-08-01",
+      "release_date_label": "Aug 01, 2018",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -219008,6 +219139,7 @@
         1262
       ],
       "reference_regions": [
+        "EUR",
         "WORLD"
       ],
       "first_ps4_release": "2017-10-17",
@@ -241480,13 +241612,14 @@
       "url": "https://www.igdb.com/games/the-diofield-chronicle",
       "game_type": "main_game",
       "reference_ids": [
-        194209
+        194209,
+        212339
       ],
       "reference_regions": [
         "WORLD"
       ],
-      "first_ps4_release": "2022-09-22",
-      "release_date_label": "Sep 22, 2022",
+      "first_ps4_release": "2022-09-20",
+      "release_date_label": "Sep 20, 2022",
       "catalogued": true,
       "listings": [
         "The DioField Chronicle"
@@ -257428,6 +257561,7 @@
       "game_type": "main_game",
       "reference_ids": [
         118218,
+        118277,
         120557,
         173793
       ],
@@ -257435,8 +257569,8 @@
         "USA",
         "WORLD"
       ],
-      "first_ps4_release": "2019-10-04",
-      "release_date_label": "Oct 04, 2019",
+      "first_ps4_release": "2019-10-01",
+      "release_date_label": "Oct 01, 2019",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -268176,7 +268310,8 @@
       "url": "https://www.igdb.com/games/uno--1",
       "game_type": "main_game",
       "reference_ids": [
-        22739
+        22739,
+        315848
       ],
       "reference_regions": [
         "WORLD"
@@ -272010,7 +272145,8 @@
         8465
       ],
       "reference_regions": [
-        "WORLD"
+        "EUR",
+        "USA"
       ],
       "first_ps4_release": "2016-11-16",
       "release_date_label": "Nov 16, 2016",
@@ -276246,6 +276382,25 @@
       "has_labelled_base": true
     },
     {
+      "canonical_id": 378243,
+      "name": "Where the Heart Rests",
+      "url": "https://www.igdb.com/games/where-the-heart-rests",
+      "game_type": "main_game",
+      "reference_ids": [
+        378243
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-04",
+      "release_date_label": "Dec 04, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 15823,
       "name": "Where the Water Tastes Like Wine",
       "url": "https://www.igdb.com/games/where-the-water-tastes-like-wine",
@@ -276757,6 +276912,26 @@
       ],
       "first_ps4_release": "2025-11-28",
       "release_date_label": "Nov 28, 2025",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 15746,
+      "name": "Who's Your Daddy",
+      "url": "https://www.igdb.com/games/whos-your-daddy",
+      "game_type": "main_game",
+      "reference_ids": [
+        15746
+      ],
+      "reference_regions": [
+        "EUR",
+        "USA"
+      ],
+      "first_ps4_release": "2024-05-02",
+      "release_date_label": "May 02, 2024",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -288150,8 +288325,7 @@
         "PC (Microsoft Windows)",
         "Mac",
         "Xbox 360",
-        "Xbox One",
-        "Nintendo Switch"
+        "Xbox One"
       ],
       "listings": [
         "Borderlands Game of The Year Edition"
@@ -289441,9 +289615,7 @@
         "Arcade",
         "PlayStation 3",
         "Nintendo GameCube",
-        "Android",
         "PC (Microsoft Windows)",
-        "iOS",
         "PlayStation Portable",
         "Xbox 360",
         "Dreamcast",
@@ -293107,7 +293279,9 @@
       "reason": "No PS4/PS VR reference match; platform/conversion review needed",
       "url": "https://www.igdb.com/games/jet-moto-3",
       "platforms": [
-        "PlayStation"
+        "PlayStation 3",
+        "PlayStation",
+        "PlayStation Portable"
       ],
       "listings": [
         "Jet Moto 3"
@@ -295719,23 +295893,6 @@
       "platforms": [],
       "listings": [
         "NemurenuTamashii"
-      ]
-    },
-    {
-      "canonical_id": 215620,
-      "name": "New Joe & Mac: Caveman Ninja",
-      "reason": "PS4/PS VR reference exists but type/date/status is outside this benchmark",
-      "url": "https://www.igdb.com/games/new-joe-and-mac-caveman-ninja",
-      "platforms": [
-        "Xbox Series X|S",
-        "PlayStation 4",
-        "PC (Microsoft Windows)",
-        "PlayStation 5",
-        "Xbox One",
-        "Nintendo Switch"
-      ],
-      "listings": [
-        "New Joe and Mac Caveman Ninja"
       ]
     },
     {
@@ -302179,7 +302336,7 @@
     },
     {
       "canonical_id": 23238,
-      "name": "WWF In Your House",
+      "name": "WWF in Your House",
       "reason": "No PS4/PS VR reference match; platform/conversion review needed",
       "url": "https://www.igdb.com/games/wwf-in-your-house",
       "platforms": [
@@ -302566,7 +302723,7 @@
       ]
     }
   ],
-  "updated_at": "2026-12-04T03:35:09.141353+00:00",
+  "updated_at": "2026-12-05T03:33:29.290269+00:00",
   "regions": {
     "summary": {
       "links": 45403,
