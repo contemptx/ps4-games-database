@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-04T03:33:34.377593+00:00",
+  "updated_at": "2026-12-05T03:31:58.026950+00:00",
   "source": "IGDB and reviewed source identities",
   "policy": "Count identified game identities once, following explicit IGDB edition version_parent links and reviewed duplicate-ID aliases. Standalone expansions, remakes and remasters remain distinct. Source-reviewed games lacking a reliable IGDB match use explicit local identities. DLC, non-standalone expansions, collections, mods, demos, prototypes, utilities and passive video experiences are separate. Ambiguous source titles are excluded pending confirmation. This is a title identity count, not a download availability or package-content guarantee.",
-  "input_sha256": "31bee04d5bb1162dd5b42313fa889bbdcb53e11a95a315771d62acb2f51c464b",
+  "input_sha256": "136f86712fb9b06858efda1dbbe4c639f15ad9ea3bcee82e66f2e4ce5c7b3187",
   "summary": {
     "visible_listings": 6264,
     "identified_unique_games": 5360,
@@ -30030,7 +30030,7 @@
       "game_type": "main_game",
       "match_method": "Reviewed: Edition label",
       "url": "https://www.igdb.com/games/jujutsu-kaisen-cursed-clash",
-      "input_igdb_id": null,
+      "input_igdb_id": 276325,
       "source_urls": [
         "https://dlpsgame.com/jujutsu-kaisen-cursed-clash-ultimate-edition-ps4-pkg/",
         "https://www.superpsx.com/jujutsu-kaisen-cursed-clash-ultimate-edition-ps4-fpkg/"
@@ -43830,9 +43830,9 @@
       "canonical_id": 8173,
       "canonical_name": "Overwatch",
       "game_type": "main_game",
-      "match_method": "Unique normalized IGDB title/alias",
+      "match_method": "Existing unique PS4 title/alias match",
       "url": "https://www.igdb.com/games/overwatch",
-      "input_igdb_id": null,
+      "input_igdb_id": 8173,
       "source_urls": [
         "https://dlpsgame.com/overwatch-origins-edition-ps4-download-free/",
         "https://www.superpsx.com/overwatch-origins-edition-ps4-fpkg/"
@@ -72515,7 +72515,7 @@
       "status": "identified",
       "igdb_id": 23238,
       "canonical_id": 23238,
-      "canonical_name": "WWF In Your House",
+      "canonical_name": "WWF in Your House",
       "game_type": "main_game",
       "match_method": "Unique normalized IGDB title/alias",
       "url": "https://www.igdb.com/games/wwf-in-your-house",
