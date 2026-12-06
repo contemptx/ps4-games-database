@@ -1,20 +1,20 @@
 {
-  "as_of": "2026-12-05",
-  "reference_fetched_at": "2026-12-05T03:33:28.420080+00:00",
+  "as_of": "2026-12-06",
+  "reference_fetched_at": "2026-12-06T03:33:40.796735+00:00",
   "policy": "IGDB reference identities with a PS4 or original PS VR release dated on or before the snapshot date. Main games, standalone expansions, ports, remakes, remasters and expanded games are included. Explicit edition parents and reviewed duplicate-ID aliases count once. DLC, updates, bundles, episodes, seasons, mods and forks are excluded. Future, undated and explicitly unreleased records are excluded; partial dates qualify only after the end of their stated period. This is a third-party reference, not Sony's official total. An unmatched ID is a candidate gap, not proof that a game is missing. Regional variants do not increase the unique-title count.",
   "summary": {
     "catalogue_unique_identities": 5360,
-    "reference_unique_games": 13354,
+    "reference_unique_games": 13363,
     "reference_matches": 4139,
-    "reference_gaps": 9215,
+    "reference_gaps": 9224,
     "matches_with_labelled_base": 3680,
     "local_ps4_or_psvr_reference": 4197,
     "local_without_ps4_reference": 1155,
     "local_identities_without_igdb": 8,
     "local_outside_dated_benchmark": 1221,
     "excluded_reference_records": {
-      "future_undated_or_unreleased_date": 781,
-      "out_of_scope_type": 5449,
+      "future_undated_or_unreleased_date": 783,
+      "out_of_scope_type": 5456,
       "unreleased_status": 314,
       "unresolved_edition_parent": 12
     }
@@ -33618,6 +33618,27 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 433195,
+      "name": "Batya in the Building: 10 Years Later",
+      "url": "https://www.igdb.com/games/batya-in-the-building-10-years-later",
+      "game_type": "main_game",
+      "reference_ids": [
+        433195
+      ],
+      "reference_regions": [
+        "ASIA",
+        "EUR",
+        "USA"
+      ],
+      "first_ps4_release": "2026-12-04",
+      "release_date_label": "Dec 04, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 124134,
       "name": "Bayala: The Game",
       "url": "https://www.igdb.com/games/bayala-the-game",
@@ -40612,6 +40633,25 @@
         "USA"
       ],
       "has_labelled_base": true
+    },
+    {
+      "canonical_id": 335547,
+      "name": "Book Supermarket: Library Manager Simulator",
+      "url": "https://www.igdb.com/games/book-supermarket-library-manager-simulator",
+      "game_type": "main_game",
+      "reference_ids": [
+        335547
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2025-12-02",
+      "release_date_label": "Dec 02, 2025",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
     },
     {
       "canonical_id": 121218,
@@ -54135,6 +54175,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 262791,
+      "name": "Clarity: The Seven Demons of Vanguardia",
+      "url": "https://www.igdb.com/games/clarity-the-seven-demons-of-vanguardia",
+      "game_type": "main_game",
+      "reference_ids": [
+        262791
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-07-01",
+      "release_date_label": "Jul 01, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 34703,
       "name": "Clash Cup Turbo",
       "url": "https://www.igdb.com/games/clash-cup-turbo",
@@ -64558,10 +64617,12 @@
       "url": "https://www.igdb.com/games/dark-souls-ii-scholar-of-the-first-sin",
       "game_type": "expanded_game",
       "reference_ids": [
-        8222
+        8222,
+        433221
       ],
       "reference_regions": [
         "EUR",
+        "JPN",
         "USA",
         "WORLD"
       ],
@@ -85294,14 +85355,15 @@
       "game_type": "main_game",
       "reference_ids": [
         14172,
-        90054
+        90054,
+        102126
       ],
       "reference_regions": [
         "JPN",
         "WORLD"
       ],
-      "first_ps4_release": "2018-05-29",
-      "release_date_label": "May 29, 2018",
+      "first_ps4_release": "2018-05-22",
+      "release_date_label": "May 22, 2018",
       "catalogued": true,
       "listings": [
         "Everspace"
@@ -106085,6 +106147,25 @@
       "has_labelled_base": true
     },
     {
+      "canonical_id": 397817,
+      "name": "Graveyard Keeper II",
+      "url": "https://www.igdb.com/games/graveyard-keeper-ii",
+      "game_type": "main_game",
+      "reference_ids": [
+        397817
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-09-22",
+      "release_date_label": "Sep 22, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 144277,
       "name": "GraviFire",
       "url": "https://www.igdb.com/games/gravifire",
@@ -117837,6 +117918,25 @@
       ],
       "first_ps4_release": "2024-03-29",
       "release_date_label": "Mar 29, 2024",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 267094,
+      "name": "House 2",
+      "url": "https://www.igdb.com/games/house-2",
+      "game_type": "main_game",
+      "reference_ids": [
+        267094
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-10-23",
+      "release_date_label": "Oct 23, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -207796,6 +207896,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 409287,
+      "name": "Seishin",
+      "url": "https://www.igdb.com/games/seishin",
+      "game_type": "main_game",
+      "reference_ids": [
+        409287
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-07-03",
+      "release_date_label": "Jul 03, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 76882,
       "name": "Sekiro: Shadows Die Twice",
       "url": "https://www.igdb.com/games/sekiro-shadows-die-twice",
@@ -276920,7 +277039,7 @@
     },
     {
       "canonical_id": 15746,
-      "name": "Who's Your Daddy",
+      "name": "Who's Your Daddy?!",
       "url": "https://www.igdb.com/games/whos-your-daddy",
       "game_type": "main_game",
       "reference_ids": [
@@ -279353,6 +279472,25 @@
       ],
       "first_ps4_release": "2023-01-27",
       "release_date_label": "Jan 27, 2023",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 395314,
+      "name": "Wonders Puzzle",
+      "url": "https://www.igdb.com/games/wonders-puzzle",
+      "game_type": "main_game",
+      "reference_ids": [
+        395314
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-03-07",
+      "release_date_label": "Mar 07, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -282973,6 +283111,25 @@
       "has_labelled_base": true
     },
     {
+      "canonical_id": 223376,
+      "name": "Yomi 2",
+      "url": "https://www.igdb.com/games/yomi-2",
+      "game_type": "main_game",
+      "reference_ids": [
+        223376
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-05-13",
+      "release_date_label": "May 13, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 27732,
       "name": "Yonder: The Cloud Catcher Chronicles",
       "url": "https://www.igdb.com/games/yonder-the-cloud-catcher-chronicles",
@@ -285634,6 +285791,25 @@
       ],
       "first_ps4_release": "2025-09-04",
       "release_date_label": "Sep 04, 2025",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 334106,
+      "name": "Zombie Quarantine: Blackout Survival",
+      "url": "https://www.igdb.com/games/zombie-quarantine-blackout-survival",
+      "game_type": "main_game",
+      "reference_ids": [
+        334106
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2025-11-19",
+      "release_date_label": "Nov 19, 2025",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -298330,7 +298506,7 @@
     },
     {
       "canonical_id": 44967,
-      "name": "Shrek Treasure Hunt",
+      "name": "Shrek: Treasure Hunt",
       "reason": "No PS4/PS VR reference match; platform/conversion review needed",
       "url": "https://www.igdb.com/games/shrek-treasure-hunt",
       "platforms": [
@@ -302723,7 +302899,7 @@
       ]
     }
   ],
-  "updated_at": "2026-12-05T03:33:29.290269+00:00",
+  "updated_at": "2026-12-06T03:33:41.476068+00:00",
   "regions": {
     "summary": {
       "links": 45403,
