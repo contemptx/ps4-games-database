@@ -1,19 +1,19 @@
 {
-  "as_of": "2026-12-07",
-  "reference_fetched_at": "2026-12-07T03:36:22.166706+00:00",
+  "as_of": "2026-12-08",
+  "reference_fetched_at": "2026-12-08T03:34:23.469757+00:00",
   "policy": "IGDB reference identities with a PS4 or original PS VR release dated on or before the snapshot date. Main games, standalone expansions, ports, remakes, remasters and expanded games are included. Explicit edition parents and reviewed duplicate-ID aliases count once. DLC, updates, bundles, episodes, seasons, mods and forks are excluded. Future, undated and explicitly unreleased records are excluded; partial dates qualify only after the end of their stated period. This is a third-party reference, not Sony's official total. An unmatched ID is a candidate gap, not proof that a game is missing. Regional variants do not increase the unique-title count.",
   "summary": {
     "catalogue_unique_identities": 5360,
-    "reference_unique_games": 13364,
+    "reference_unique_games": 13371,
     "reference_matches": 4139,
-    "reference_gaps": 9225,
+    "reference_gaps": 9232,
     "matches_with_labelled_base": 3680,
     "local_ps4_or_psvr_reference": 4197,
     "local_without_ps4_reference": 1155,
     "local_identities_without_igdb": 8,
     "local_outside_dated_benchmark": 1221,
     "excluded_reference_records": {
-      "future_undated_or_unreleased_date": 784,
+      "future_undated_or_unreleased_date": 782,
       "out_of_scope_type": 5458,
       "unreleased_status": 314,
       "unresolved_edition_parent": 12
@@ -82371,6 +82371,25 @@
       ],
       "first_ps4_release": "2026-04-28",
       "release_date_label": "Apr 28, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 143432,
+      "name": "Elements Destiny",
+      "url": "https://www.igdb.com/games/elements-destiny",
+      "game_type": "main_game",
+      "reference_ids": [
+        143432
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-08",
+      "release_date_label": "Dec 08, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -190894,6 +190913,25 @@
       "has_labelled_base": true
     },
     {
+      "canonical_id": 130287,
+      "name": "Raider Kid and the Ruby Chest",
+      "url": "https://www.igdb.com/games/raider-kid-and-the-ruby-chest",
+      "game_type": "main_game",
+      "reference_ids": [
+        130287
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-08",
+      "release_date_label": "Dec 08, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 19011,
       "name": "Raiders of the Broken Planet",
       "url": "https://www.igdb.com/games/raiders-of-the-broken-planet",
@@ -238789,6 +238827,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 409303,
+      "name": "The Adventures of Hori: Cowboy Planet",
+      "url": "https://www.igdb.com/games/the-adventures-of-hori-cowboy-planet",
+      "game_type": "main_game",
+      "reference_ids": [
+        409303
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-04-07",
+      "release_date_label": "Apr 07, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 243345,
       "name": "The Alchemist of Ars Magna",
       "url": "https://www.igdb.com/games/the-alchemist-of-ars-magna",
@@ -250239,6 +250296,25 @@
       ],
       "first_ps4_release": "2021-01-13",
       "release_date_label": "Jan 13, 2021",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 402054,
+      "name": "The Pirate Keko",
+      "url": "https://www.igdb.com/games/the-pirate-keko",
+      "game_type": "main_game",
+      "reference_ids": [
+        402054
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-05-20",
+      "release_date_label": "May 20, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -275535,6 +275611,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 409308,
+      "name": "Weird Chirstmas Tales: Caga Tió",
+      "url": "https://www.igdb.com/games/weird-chirstmas-tales-caga-tio",
+      "game_type": "main_game",
+      "reference_ids": [
+        409308
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-02-19",
+      "release_date_label": "Feb 19, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 127350,
       "name": "Weird West",
       "url": "https://www.igdb.com/games/weird-west",
@@ -279942,6 +280037,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 409306,
+      "name": "WordGrid Search",
+      "url": "https://www.igdb.com/games/wordgrid-search",
+      "game_type": "main_game",
+      "reference_ids": [
+        409306
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-03-27",
+      "release_date_label": "Mar 27, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 103388,
       "name": "Wordhunters",
       "url": "https://www.igdb.com/games/wordhunters",
@@ -281318,6 +281432,25 @@
         "USA"
       ],
       "has_labelled_base": true
+    },
+    {
+      "canonical_id": 317268,
+      "name": "Wukong's Child: Monkey King Myth",
+      "url": "https://www.igdb.com/games/wukongs-child-monkey-king-myth",
+      "game_type": "main_game",
+      "reference_ids": [
+        317268
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2025-06-16",
+      "release_date_label": "Jun 16, 2025",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
     },
     {
       "canonical_id": 29586,
@@ -291463,7 +291596,9 @@
       "reason": "No PS4/PS VR reference match; platform/conversion review needed",
       "url": "https://www.igdb.com/games/eagle-one-harrier-attack",
       "platforms": [
-        "PlayStation"
+        "PlayStation 3",
+        "PlayStation",
+        "PlayStation Portable"
       ],
       "listings": [
         "Eagle One Harrier Attack"
@@ -292066,7 +292201,6 @@
       "platforms": [
         "PlayStation 3",
         "PC (Microsoft Windows)",
-        "PlayStation Vita",
         "Sega Saturn",
         "PlayStation",
         "PlayStation Portable"
@@ -302918,7 +303052,7 @@
       ]
     }
   ],
-  "updated_at": "2026-12-07T03:36:23.008053+00:00",
+  "updated_at": "2026-12-08T03:34:23.945417+00:00",
   "regions": {
     "summary": {
       "links": 45403,
