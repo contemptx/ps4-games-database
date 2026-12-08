@@ -1,6 +1,6 @@
 # Game identity review
 
-Updated: 2026-12-07T03:34:45.921726+00:00
+Updated: 2026-12-08T03:32:37.087678+00:00
 
 **5,360 identified unique games** across 6,264 visible listings.
 
