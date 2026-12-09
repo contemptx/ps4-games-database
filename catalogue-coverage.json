@@ -1,20 +1,20 @@
 {
-  "as_of": "2026-12-08",
-  "reference_fetched_at": "2026-12-08T03:34:23.469757+00:00",
+  "as_of": "2026-12-09",
+  "reference_fetched_at": "2026-12-09T03:38:49.542180+00:00",
   "policy": "IGDB reference identities with a PS4 or original PS VR release dated on or before the snapshot date. Main games, standalone expansions, ports, remakes, remasters and expanded games are included. Explicit edition parents and reviewed duplicate-ID aliases count once. DLC, updates, bundles, episodes, seasons, mods and forks are excluded. Future, undated and explicitly unreleased records are excluded; partial dates qualify only after the end of their stated period. This is a third-party reference, not Sony's official total. An unmatched ID is a candidate gap, not proof that a game is missing. Regional variants do not increase the unique-title count.",
   "summary": {
     "catalogue_unique_identities": 5360,
-    "reference_unique_games": 13371,
+    "reference_unique_games": 13374,
     "reference_matches": 4139,
-    "reference_gaps": 9232,
+    "reference_gaps": 9235,
     "matches_with_labelled_base": 3680,
     "local_ps4_or_psvr_reference": 4197,
     "local_without_ps4_reference": 1155,
     "local_identities_without_igdb": 8,
     "local_outside_dated_benchmark": 1221,
     "excluded_reference_records": {
-      "future_undated_or_unreleased_date": 782,
-      "out_of_scope_type": 5458,
+      "future_undated_or_unreleased_date": 786,
+      "out_of_scope_type": 5464,
       "unreleased_status": 314,
       "unresolved_edition_parent": 12
     }
@@ -46198,7 +46198,8 @@
       "url": "https://www.igdb.com/games/call-of-duty-black-ops-6",
       "game_type": "main_game",
       "reference_ids": [
-        302156
+        302156,
+        331251
       ],
       "reference_regions": [
         "WORLD"
@@ -119603,8 +119604,7 @@
         146054
       ],
       "reference_regions": [
-        "EUR",
-        "USA"
+        "WORLD"
       ],
       "first_ps4_release": "2022-08-25",
       "release_date_label": "Aug 25, 2022",
@@ -194197,6 +194197,25 @@
       ],
       "first_ps4_release": "2022-03-24",
       "release_date_label": "Mar 24, 2022",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 375471,
+      "name": "Releaseburg",
+      "url": "https://www.igdb.com/games/releaseburg",
+      "game_type": "main_game",
+      "reference_ids": [
+        375471
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-01-21",
+      "release_date_label": "Jan 21, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -278677,6 +278696,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 258962,
+      "name": "Wish Upon a Llama",
+      "url": "https://www.igdb.com/games/wish-upon-a-llama",
+      "game_type": "main_game",
+      "reference_ids": [
+        258962
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-09",
+      "release_date_label": "Dec 09, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 165174,
       "name": "Witch Hunter",
       "url": "https://www.igdb.com/games/witch-hunter",
@@ -282712,6 +282750,25 @@
       ],
       "first_ps4_release": "2023-12-07",
       "release_date_label": "Dec 07, 2023",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 391021,
+      "name": "Yamigatari: For3st",
+      "url": "https://www.igdb.com/games/yamigatari-for3st",
+      "game_type": "main_game",
+      "reference_ids": [
+        391021
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-09",
+      "release_date_label": "Dec 09, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -303052,7 +303109,7 @@
       ]
     }
   ],
-  "updated_at": "2026-12-08T03:34:23.945417+00:00",
+  "updated_at": "2026-12-09T03:38:50.095861+00:00",
   "regions": {
     "summary": {
       "links": 45403,
