@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-09",
-  "reference_fetched_at": "2026-12-09T03:38:49.542180+00:00",
+  "as_of": "2026-12-10",
+  "reference_fetched_at": "2026-12-10T03:38:42.363187+00:00",
   "policy": "IGDB reference identities with a PS4 or original PS VR release dated on or before the snapshot date. Main games, standalone expansions, ports, remakes, remasters and expanded games are included. Explicit edition parents and reviewed duplicate-ID aliases count once. DLC, updates, bundles, episodes, seasons, mods and forks are excluded. Future, undated and explicitly unreleased records are excluded; partial dates qualify only after the end of their stated period. This is a third-party reference, not Sony's official total. An unmatched ID is a candidate gap, not proof that a game is missing. Regional variants do not increase the unique-title count.",
   "summary": {
     "catalogue_unique_identities": 5360,
-    "reference_unique_games": 13374,
+    "reference_unique_games": 13385,
     "reference_matches": 4139,
-    "reference_gaps": 9235,
+    "reference_gaps": 9246,
     "matches_with_labelled_base": 3680,
     "local_ps4_or_psvr_reference": 4197,
     "local_without_ps4_reference": 1155,
@@ -14,7 +14,7 @@
     "local_outside_dated_benchmark": 1221,
     "excluded_reference_records": {
       "future_undated_or_unreleased_date": 786,
-      "out_of_scope_type": 5464,
+      "out_of_scope_type": 5468,
       "unreleased_status": 314,
       "unresolved_edition_parent": 12
     }
@@ -7370,6 +7370,25 @@
       "has_labelled_base": true
     },
     {
+      "canonical_id": 273626,
+      "name": "Ad Fundum",
+      "url": "https://www.igdb.com/games/ad-fundum",
+      "game_type": "main_game",
+      "reference_ids": [
+        273626
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2025-11-07",
+      "release_date_label": "Nov 07, 2025",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 16298,
       "name": "Adam's Venture: Origins",
       "url": "https://www.igdb.com/games/adams-venture-origins",
@@ -8126,6 +8145,25 @@
       ],
       "first_ps4_release": "2024-11-01",
       "release_date_label": "Nov 01, 2024",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 277563,
+      "name": "Aeruta",
+      "url": "https://www.igdb.com/games/aeruta",
+      "game_type": "main_game",
+      "reference_ids": [
+        277563
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-10",
+      "release_date_label": "Dec 10, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -9157,6 +9195,25 @@
         "USA"
       ],
       "has_labelled_base": true
+    },
+    {
+      "canonical_id": 419356,
+      "name": "Agent Skunk: Stink Ops",
+      "url": "https://www.igdb.com/games/agent-skunk-stink-ops",
+      "game_type": "main_game",
+      "reference_ids": [
+        419356
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-10",
+      "release_date_label": "Dec 10, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
     },
     {
       "canonical_id": 32184,
@@ -30819,6 +30876,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 389062,
+      "name": "Backrooms: Poolrooms",
+      "url": "https://www.igdb.com/games/backrooms-poolrooms",
+      "game_type": "main_game",
+      "reference_ids": [
+        389062
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-02-13",
+      "release_date_label": "Feb 13, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 399294,
       "name": "Backrooms: The Twisted One",
       "url": "https://www.igdb.com/games/backrooms-the-twisted-one",
@@ -34860,6 +34936,25 @@
       "has_labelled_base": true
     },
     {
+      "canonical_id": 405394,
+      "name": "Bench Simulator",
+      "url": "https://www.igdb.com/games/bench-simulator",
+      "game_type": "main_game",
+      "reference_ids": [
+        405394
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-05-29",
+      "release_date_label": "May 29, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 120163,
       "name": "Bendy and the Dark Revival",
       "url": "https://www.igdb.com/games/bendy-and-the-dark-revival",
@@ -35093,6 +35188,25 @@
       ],
       "first_ps4_release": "2022-11-18",
       "release_date_label": "Nov 18, 2022",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 261567,
+      "name": "Bestial Reception",
+      "url": "https://www.igdb.com/games/bestial-reception",
+      "game_type": "main_game",
+      "reference_ids": [
+        261567
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-05-28",
+      "release_date_label": "May 28, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -47534,6 +47648,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 328564,
+      "name": "Car Heist Simulator: Thief Mechanic",
+      "url": "https://www.igdb.com/games/car-heist-simulator-thief-mechanic",
+      "game_type": "main_game",
+      "reference_ids": [
+        328564
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2025-12-18",
+      "release_date_label": "Dec 18, 2025",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 119511,
       "name": "Car Mayhem",
       "url": "https://www.igdb.com/games/car-mayhem",
@@ -48378,6 +48511,25 @@
       ],
       "first_ps4_release": "2021-06-01",
       "release_date_label": "Jun 01, 2021",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 330234,
+      "name": "Carpathian Night Starring Bela Lugosi",
+      "url": "https://www.igdb.com/games/carpathian-night-starring-bela-lugosi",
+      "game_type": "main_game",
+      "reference_ids": [
+        330234
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-06-09",
+      "release_date_label": "Jun 09, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -88660,6 +88812,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 383138,
+      "name": "Farming Camp",
+      "url": "https://www.igdb.com/games/farming-camp",
+      "game_type": "main_game",
+      "reference_ids": [
+        383138
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-09-24",
+      "release_date_label": "Sep 24, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 417857,
       "name": "Farming Life: Agriculture Simulator",
       "url": "https://www.igdb.com/games/farming-life-agriculture-simulator",
@@ -109613,6 +109784,25 @@
       ],
       "first_ps4_release": "2023-10-30",
       "release_date_label": "Oct 30, 2023",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 168662,
+      "name": "Halver",
+      "url": "https://www.igdb.com/games/halver",
+      "game_type": "main_game",
+      "reference_ids": [
+        168662
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-10",
+      "release_date_label": "Dec 10, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -164750,7 +164940,7 @@
     },
     {
       "canonical_id": 131999,
-      "name": "NieR Replicant ver.1.22474487139...",
+      "name": "Nier Replicant ver.1.22474487139...",
       "url": "https://www.igdb.com/games/nier-replicant-ver-dot-1-22474487139-dot-dot-dot",
       "game_type": "remaster",
       "reference_ids": [
@@ -187804,6 +187994,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 405378,
+      "name": "Puzzle Piecer: The Joys of Spring",
+      "url": "https://www.igdb.com/games/puzzle-piecer-the-joys-of-spring",
+      "game_type": "main_game",
+      "reference_ids": [
+        405378
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-06-05",
+      "release_date_label": "Jun 05, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 340834,
       "name": "Puzzle Piecer: The Pattern",
       "url": "https://www.igdb.com/games/puzzle-piecer-the-pattern",
@@ -191978,25 +192187,6 @@
         "USA"
       ],
       "has_labelled_base": true
-    },
-    {
-      "canonical_id": 416114,
-      "name": "Ratchet & Clank",
-      "url": "https://www.igdb.com/games/ratchet-and-clank--3",
-      "game_type": "port",
-      "reference_ids": [
-        416114
-      ],
-      "reference_regions": [
-        "WORLD"
-      ],
-      "first_ps4_release": "2026-11-17",
-      "release_date_label": "Nov 17, 2026",
-      "catalogued": false,
-      "listings": [],
-      "package_regions": [],
-      "base_regions": [],
-      "has_labelled_base": false
     },
     {
       "canonical_id": 308039,
@@ -207109,6 +207299,25 @@
       ],
       "first_ps4_release": "2019-07-02",
       "release_date_label": "Jul 02, 2019",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 284493,
+      "name": "Scream and Steel: Horror Story Shooter",
+      "url": "https://www.igdb.com/games/scream-and-steel-horror-story-shooter",
+      "game_type": "main_game",
+      "reference_ids": [
+        284493
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-01-20",
+      "release_date_label": "Jan 20, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -303109,7 +303318,7 @@
       ]
     }
   ],
-  "updated_at": "2026-12-09T03:38:50.095861+00:00",
+  "updated_at": "2026-12-10T03:38:43.012304+00:00",
   "regions": {
     "summary": {
       "links": 45403,
