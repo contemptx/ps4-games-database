@@ -1,6 +1,6 @@
 var gameIdentities = {
   "schema_version": 2,
-  "updated_at": "2026-12-09T03:37:17.892998+00:00",
+  "updated_at": "2026-12-10T03:37:17.485536+00:00",
   "source": "IGDB and reviewed source identities",
   "policy": "Count identified game identities once, following explicit IGDB edition version_parent links and reviewed duplicate-ID aliases. Standalone expansions, remakes and remasters remain distinct. Source-reviewed games lacking a reliable IGDB match use explicit local identities. DLC, non-standalone expansions, collections, mods, demos, prototypes, utilities and passive video experiences are separate. Ambiguous source titles are excluded pending confirmation. This is a title identity count, not a download availability or package-content guarantee.",
   "input_sha256": "136f86712fb9b06858efda1dbbe4c639f15ad9ea3bcee82e66f2e4ce5c7b3187",
@@ -41844,7 +41844,7 @@ var gameIdentities = {
       "status": "identified",
       "igdb_id": 131999,
       "canonical_id": 131999,
-      "canonical_name": "NieR Replicant ver.1.22474487139...",
+      "canonical_name": "Nier Replicant ver.1.22474487139...",
       "game_type": "remaster",
       "match_method": "Existing unique PS4 title/alias match",
       "url": "https://www.igdb.com/games/nier-replicant-ver-dot-1-22474487139-dot-dot-dot",
