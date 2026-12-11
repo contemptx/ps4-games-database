@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-10",
-  "reference_fetched_at": "2026-12-10T03:38:42.363187+00:00",
+  "as_of": "2026-12-11",
+  "reference_fetched_at": "2026-12-11T03:38:43.518867+00:00",
   "policy": "IGDB reference identities with a PS4 or original PS VR release dated on or before the snapshot date. Main games, standalone expansions, ports, remakes, remasters and expanded games are included. Explicit edition parents and reviewed duplicate-ID aliases count once. DLC, updates, bundles, episodes, seasons, mods and forks are excluded. Future, undated and explicitly unreleased records are excluded; partial dates qualify only after the end of their stated period. This is a third-party reference, not Sony's official total. An unmatched ID is a candidate gap, not proof that a game is missing. Regional variants do not increase the unique-title count.",
   "summary": {
     "catalogue_unique_identities": 5360,
-    "reference_unique_games": 13385,
+    "reference_unique_games": 13388,
     "reference_matches": 4139,
-    "reference_gaps": 9246,
+    "reference_gaps": 9249,
     "matches_with_labelled_base": 3680,
     "local_ps4_or_psvr_reference": 4197,
     "local_without_ps4_reference": 1155,
@@ -14,7 +14,7 @@
     "local_outside_dated_benchmark": 1221,
     "excluded_reference_records": {
       "future_undated_or_unreleased_date": 786,
-      "out_of_scope_type": 5468,
+      "out_of_scope_type": 5472,
       "unreleased_status": 314,
       "unresolved_edition_parent": 12
     }
@@ -12021,6 +12021,25 @@
       ],
       "first_ps4_release": "2023-03-24",
       "release_date_label": "Mar 24, 2023",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 423385,
+      "name": "Alphadia F",
+      "url": "https://www.igdb.com/games/alphadia-f",
+      "game_type": "main_game",
+      "reference_ids": [
+        423385
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-11",
+      "release_date_label": "Dec 11, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -97729,6 +97748,25 @@
       "has_labelled_base": true
     },
     {
+      "canonical_id": 434469,
+      "name": "Full Throttle: All-American Racing",
+      "url": "https://www.igdb.com/games/full-throttle-all-american-racing--1",
+      "game_type": "port",
+      "reference_ids": [
+        434469
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-11",
+      "release_date_label": "Dec 11, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 204028,
       "name": "Full Void",
       "url": "https://www.igdb.com/games/full-void",
@@ -108072,6 +108110,25 @@
         "EUR"
       ],
       "has_labelled_base": true
+    },
+    {
+      "canonical_id": 434483,
+      "name": "Guilty Gear: Strive - Ragna the Bloodedge",
+      "url": "https://www.igdb.com/games/guilty-gear-strive-ragna-the-bloodedge",
+      "game_type": "main_game",
+      "reference_ids": [
+        434483
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-11",
+      "release_date_label": "Dec 11, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
     },
     {
       "canonical_id": 9741,
@@ -291191,8 +291248,10 @@
       "reason": "No PS4/PS VR reference match; platform/conversion review needed",
       "url": "https://www.igdb.com/games/disneys-102-dalmatians-puppies-to-the-rescue",
       "platforms": [
+        "PlayStation 3",
         "PC (Microsoft Windows)",
         "PlayStation",
+        "PlayStation Portable",
         "Dreamcast"
       ],
       "listings": [
@@ -301774,7 +301833,9 @@
       "reason": "No PS4/PS VR reference match; platform/conversion review needed",
       "url": "https://www.igdb.com/games/toy-story-racer",
       "platforms": [
-        "PlayStation"
+        "PlayStation 3",
+        "PlayStation",
+        "PlayStation Portable"
       ],
       "listings": [
         "Disney Pixar Toy Story Racer"
@@ -303318,7 +303379,7 @@
       ]
     }
   ],
-  "updated_at": "2026-12-10T03:38:43.012304+00:00",
+  "updated_at": "2026-12-11T03:38:44.205215+00:00",
   "regions": {
     "summary": {
       "links": 45403,
