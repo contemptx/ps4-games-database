@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-11",
-  "reference_fetched_at": "2026-12-11T03:38:43.518867+00:00",
+  "as_of": "2026-12-12",
+  "reference_fetched_at": "2026-12-12T03:37:31.057898+00:00",
   "policy": "IGDB reference identities with a PS4 or original PS VR release dated on or before the snapshot date. Main games, standalone expansions, ports, remakes, remasters and expanded games are included. Explicit edition parents and reviewed duplicate-ID aliases count once. DLC, updates, bundles, episodes, seasons, mods and forks are excluded. Future, undated and explicitly unreleased records are excluded; partial dates qualify only after the end of their stated period. This is a third-party reference, not Sony's official total. An unmatched ID is a candidate gap, not proof that a game is missing. Regional variants do not increase the unique-title count.",
   "summary": {
     "catalogue_unique_identities": 5360,
-    "reference_unique_games": 13388,
+    "reference_unique_games": 13390,
     "reference_matches": 4139,
-    "reference_gaps": 9249,
+    "reference_gaps": 9251,
     "matches_with_labelled_base": 3680,
     "local_ps4_or_psvr_reference": 4197,
     "local_without_ps4_reference": 1155,
@@ -14,7 +14,7 @@
     "local_outside_dated_benchmark": 1221,
     "excluded_reference_records": {
       "future_undated_or_unreleased_date": 786,
-      "out_of_scope_type": 5472,
+      "out_of_scope_type": 5474,
       "unreleased_status": 314,
       "unresolved_edition_parent": 12
     }
@@ -30242,7 +30242,8 @@
       "game_type": "main_game",
       "reference_ids": [
         109475,
-        139918
+        139918,
+        166972
       ],
       "reference_regions": [
         "EUR",
@@ -89889,6 +89890,25 @@
       ],
       "first_ps4_release": "2020-09-30",
       "release_date_label": "Sep 30, 2020",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 434668,
+      "name": "Feda: The Emblem of Justice",
+      "url": "https://www.igdb.com/games/feda-the-emblem-of-justice--1",
+      "game_type": "port",
+      "reference_ids": [
+        434668
+      ],
+      "reference_regions": [
+        "JPN"
+      ],
+      "first_ps4_release": "2026-12-09",
+      "release_date_label": "Dec 09, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -263066,6 +263086,25 @@
       "has_labelled_base": true
     },
     {
+      "canonical_id": 434682,
+      "name": "Trinea",
+      "url": "https://www.igdb.com/games/trinea--1",
+      "game_type": "port",
+      "reference_ids": [
+        434682
+      ],
+      "reference_regions": [
+        "JPN"
+      ],
+      "first_ps4_release": "2026-12-09",
+      "release_date_label": "Dec 09, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 218520,
       "name": "Trinity Fusion",
       "url": "https://www.igdb.com/games/trinity-fusion",
@@ -280152,7 +280191,7 @@
     },
     {
       "canonical_id": 401435,
-      "name": "Word Search By Jgabrib",
+      "name": "Word Search by Jgabrib",
       "url": "https://www.igdb.com/games/word-search-by-jgabrib",
       "game_type": "main_game",
       "reference_ids": [
@@ -303379,7 +303418,7 @@
       ]
     }
   ],
-  "updated_at": "2026-12-11T03:38:44.205215+00:00",
+  "updated_at": "2026-12-12T03:37:31.689136+00:00",
   "regions": {
     "summary": {
       "links": 45403,
