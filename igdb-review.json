@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T03:35:57.958828+00:00",
+  "updated_at": "2026-12-12T03:34:53.272426+00:00",
   "records": [
     {
       "name": ".hack//Infection PS2-PS4 Ported",
@@ -11858,14 +11858,6 @@
       "candidate_ids": []
     },
     {
-      "name": "Resident Evil Revelations",
-      "status": "ambiguous",
-      "candidate_ids": [
-        978,
-        150045
-      ]
-    },
-    {
       "name": "Resident Evil Revelations 2 4",
       "status": "unmatched",
       "candidate_ids": []
@@ -11874,14 +11866,6 @@
       "name": "Resident Evil Revelations 4",
       "status": "unmatched",
       "candidate_ids": []
-    },
-    {
-      "name": "Resident Evil Revelations PS4",
-      "status": "ambiguous",
-      "candidate_ids": [
-        978,
-        150045
-      ]
     },
     {
       "name": "Resident Evil Survivor",
