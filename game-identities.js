@@ -1,9 +1,9 @@
 var gameIdentities = {
   "schema_version": 2,
-  "updated_at": "2026-12-11T03:37:09.670508+00:00",
+  "updated_at": "2026-12-12T03:35:56.633273+00:00",
   "source": "IGDB and reviewed source identities",
   "policy": "Count identified game identities once, following explicit IGDB edition version_parent links and reviewed duplicate-ID aliases. Standalone expansions, remakes and remasters remain distinct. Source-reviewed games lacking a reliable IGDB match use explicit local identities. DLC, non-standalone expansions, collections, mods, demos, prototypes, utilities and passive video experiences are separate. Ambiguous source titles are excluded pending confirmation. This is a title identity count, not a download availability or package-content guarantee.",
-  "input_sha256": "136f86712fb9b06858efda1dbbe4c639f15ad9ea3bcee82e66f2e4ce5c7b3187",
+  "input_sha256": "f20afe42b9d1b9a1d85ca272ffd4b4382ec63cd72c704bc041642e7e443685c1",
   "summary": {
     "visible_listings": 6264,
     "identified_unique_games": 5360,
@@ -48704,7 +48704,7 @@ var gameIdentities = {
       "game_type": "remaster",
       "match_method": "Reviewed: Reviewed source release year, original platform, serial and/or full game title against candidate records",
       "url": "https://www.igdb.com/games/resident-evil-revelations--1",
-      "input_igdb_id": null,
+      "input_igdb_id": 150045,
       "source_urls": [
         "https://dlpsgame.com/resident-evil-revelations-ps4-download-free/",
         "https://www.superpsx.com/resident-evil-revelations-ps4-iso/"
