@@ -1,20 +1,20 @@
 {
-  "as_of": "2026-12-14",
-  "reference_fetched_at": "2026-12-14T03:41:48.761677+00:00",
+  "as_of": "2026-12-15",
+  "reference_fetched_at": "2026-12-15T03:38:52.640089+00:00",
   "policy": "IGDB reference identities with a PS4 or original PS VR release dated on or before the snapshot date. Main games, standalone expansions, ports, remakes, remasters and expanded games are included. Explicit edition parents and reviewed duplicate-ID aliases count once. DLC, updates, bundles, episodes, seasons, mods and forks are excluded. Future, undated and explicitly unreleased records are excluded; partial dates qualify only after the end of their stated period. This is a third-party reference, not Sony's official total. An unmatched ID is a candidate gap, not proof that a game is missing. Regional variants do not increase the unique-title count.",
   "summary": {
     "catalogue_unique_identities": 5360,
-    "reference_unique_games": 13392,
+    "reference_unique_games": 13395,
     "reference_matches": 4139,
-    "reference_gaps": 9253,
+    "reference_gaps": 9256,
     "matches_with_labelled_base": 3680,
     "local_ps4_or_psvr_reference": 4197,
     "local_without_ps4_reference": 1155,
     "local_identities_without_igdb": 8,
     "local_outside_dated_benchmark": 1221,
     "excluded_reference_records": {
-      "future_undated_or_unreleased_date": 785,
-      "out_of_scope_type": 5482,
+      "future_undated_or_unreleased_date": 782,
+      "out_of_scope_type": 5483,
       "unreleased_status": 314,
       "unresolved_edition_parent": 12
     }
@@ -128219,8 +128219,8 @@
     },
     {
       "canonical_id": 398286,
-      "name": "Karaoke@DAM for PlayStation 4",
-      "url": "https://www.igdb.com/games/karaoke-at-dam-for-playstation-4",
+      "name": "Karaoke@DAM",
+      "url": "https://www.igdb.com/games/karaoke-at-dam",
       "game_type": "main_game",
       "reference_ids": [
         398286
@@ -192289,6 +192289,25 @@
       "has_labelled_base": true
     },
     {
+      "canonical_id": 416114,
+      "name": "Ratchet & Clank",
+      "url": "https://www.igdb.com/games/ratchet-and-clank--3",
+      "game_type": "port",
+      "reference_ids": [
+        416114
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-15",
+      "release_date_label": "Dec 15, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 308039,
       "name": "Ratchet & Clank: Size Matters",
       "url": "https://www.igdb.com/games/ratchet-and-clank-size-matters",
@@ -205873,6 +205892,25 @@
         "JPN"
       ],
       "has_labelled_base": true
+    },
+    {
+      "canonical_id": 414849,
+      "name": "Sanitarium Enhanced",
+      "url": "https://www.igdb.com/games/sanitarium-enhanced",
+      "game_type": "remaster",
+      "reference_ids": [
+        414849
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-15",
+      "release_date_label": "Dec 15, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
     },
     {
       "canonical_id": 137638,
@@ -283893,6 +283931,25 @@
       "has_labelled_base": true
     },
     {
+      "canonical_id": 398212,
+      "name": "You're Nuts!",
+      "url": "https://www.igdb.com/games/youre-nuts",
+      "game_type": "main_game",
+      "reference_ids": [
+        398212
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-15",
+      "release_date_label": "Dec 15, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 333526,
       "name": "Young Bird Endless Flight",
       "url": "https://www.igdb.com/games/young-bird-endless-flight",
@@ -303464,7 +303521,7 @@
       ]
     }
   ],
-  "updated_at": "2026-12-14T03:41:49.591685+00:00",
+  "updated_at": "2026-12-15T03:38:53.209096+00:00",
   "regions": {
     "summary": {
       "links": 45403,
