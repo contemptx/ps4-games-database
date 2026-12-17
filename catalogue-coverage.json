@@ -1,20 +1,20 @@
 {
-  "as_of": "2026-12-16",
-  "reference_fetched_at": "2026-12-16T03:31:14.472455+00:00",
+  "as_of": "2026-12-17",
+  "reference_fetched_at": "2026-12-17T03:31:00.670598+00:00",
   "policy": "IGDB reference identities with a PS4 or original PS VR release dated on or before the snapshot date. Main games, standalone expansions, ports, remakes, remasters and expanded games are included. Explicit edition parents and reviewed duplicate-ID aliases count once. DLC, updates, bundles, episodes, seasons, mods and forks are excluded. Future, undated and explicitly unreleased records are excluded; partial dates qualify only after the end of their stated period. This is a third-party reference, not Sony's official total. An unmatched ID is a candidate gap, not proof that a game is missing. Regional variants do not increase the unique-title count.",
   "summary": {
     "catalogue_unique_identities": 5360,
-    "reference_unique_games": 13396,
-    "reference_matches": 4139,
+    "reference_unique_games": 13397,
+    "reference_matches": 4140,
     "reference_gaps": 9257,
-    "matches_with_labelled_base": 3680,
+    "matches_with_labelled_base": 3681,
     "local_ps4_or_psvr_reference": 4197,
     "local_without_ps4_reference": 1155,
     "local_identities_without_igdb": 8,
-    "local_outside_dated_benchmark": 1221,
+    "local_outside_dated_benchmark": 1220,
     "excluded_reference_records": {
-      "future_undated_or_unreleased_date": 785,
-      "out_of_scope_type": 5489,
+      "future_undated_or_unreleased_date": 784,
+      "out_of_scope_type": 5490,
       "unreleased_status": 312,
       "unresolved_edition_parent": 12
     }
@@ -40284,8 +40284,8 @@
       "reference_regions": [
         "WORLD"
       ],
-      "first_ps4_release": "2025-04-18",
-      "release_date_label": "Apr 18, 2025",
+      "first_ps4_release": "2026-12-16",
+      "release_date_label": "Dec 16, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -89304,12 +89304,14 @@
       "url": "https://www.igdb.com/games/fast-striker",
       "game_type": "main_game",
       "reference_ids": [
-        9125
+        9125,
+        166998
       ],
       "reference_regions": [
         "AUS",
         "EUR",
-        "USA"
+        "USA",
+        "WORLD"
       ],
       "first_ps4_release": "2018-10-16",
       "release_date_label": "Oct 16, 2018",
@@ -132516,6 +132518,31 @@
       "package_regions": [
         "EUR",
         "USA"
+      ],
+      "base_regions": [
+        "EUR"
+      ],
+      "has_labelled_base": true
+    },
+    {
+      "canonical_id": 165463,
+      "name": "Kukoos: Lost Pets",
+      "url": "https://www.igdb.com/games/kukoos-lost-pets",
+      "game_type": "main_game",
+      "reference_ids": [
+        165463
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2022-12-06",
+      "release_date_label": "Dec 06, 2022",
+      "catalogued": true,
+      "listings": [
+        "Kukoos Lost Pets"
+      ],
+      "package_regions": [
+        "EUR"
       ],
       "base_regions": [
         "EUR"
@@ -294468,23 +294495,6 @@
       ]
     },
     {
-      "canonical_id": 165463,
-      "name": "Kukoos: Lost Pets",
-      "reason": "PS4/PS VR reference exists but type/date/status is outside this benchmark",
-      "url": "https://www.igdb.com/games/kukoos-lost-pets",
-      "platforms": [
-        "Xbox Series X|S",
-        "PlayStation 4",
-        "PC (Microsoft Windows)",
-        "PlayStation 5",
-        "Xbox One",
-        "Nintendo Switch"
-      ],
-      "listings": [
-        "Kukoos Lost Pets"
-      ]
-    },
-    {
       "canonical_id": 10909,
       "name": "Kuon",
       "reason": "No PS4/PS VR reference match; platform/conversion review needed",
@@ -303541,7 +303551,7 @@
       ]
     }
   ],
-  "updated_at": "2026-12-16T03:31:15.297378+00:00",
+  "updated_at": "2026-12-17T03:31:01.315920+00:00",
   "regions": {
     "summary": {
       "links": 45403,
