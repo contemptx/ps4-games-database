@@ -1,20 +1,20 @@
 {
-  "as_of": "2026-12-17",
-  "reference_fetched_at": "2026-12-17T03:31:00.670598+00:00",
+  "as_of": "2026-12-18",
+  "reference_fetched_at": "2026-12-18T03:32:27.789882+00:00",
   "policy": "IGDB reference identities with a PS4 or original PS VR release dated on or before the snapshot date. Main games, standalone expansions, ports, remakes, remasters and expanded games are included. Explicit edition parents and reviewed duplicate-ID aliases count once. DLC, updates, bundles, episodes, seasons, mods and forks are excluded. Future, undated and explicitly unreleased records are excluded; partial dates qualify only after the end of their stated period. This is a third-party reference, not Sony's official total. An unmatched ID is a candidate gap, not proof that a game is missing. Regional variants do not increase the unique-title count.",
   "summary": {
     "catalogue_unique_identities": 5360,
-    "reference_unique_games": 13397,
-    "reference_matches": 4140,
-    "reference_gaps": 9257,
-    "matches_with_labelled_base": 3681,
-    "local_ps4_or_psvr_reference": 4197,
-    "local_without_ps4_reference": 1155,
+    "reference_unique_games": 13407,
+    "reference_matches": 4141,
+    "reference_gaps": 9266,
+    "matches_with_labelled_base": 3682,
+    "local_ps4_or_psvr_reference": 4198,
+    "local_without_ps4_reference": 1154,
     "local_identities_without_igdb": 8,
-    "local_outside_dated_benchmark": 1220,
+    "local_outside_dated_benchmark": 1219,
     "excluded_reference_records": {
-      "future_undated_or_unreleased_date": 784,
-      "out_of_scope_type": 5490,
+      "future_undated_or_unreleased_date": 782,
+      "out_of_scope_type": 5500,
       "unreleased_status": 312,
       "unresolved_edition_parent": 12
     }
@@ -68397,6 +68397,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 107486,
+      "name": "Defending Camelot",
+      "url": "https://www.igdb.com/games/defending-camelot",
+      "game_type": "main_game",
+      "reference_ids": [
+        107486
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-03-18",
+      "release_date_label": "Mar 18, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 10184,
       "name": "Defense Grid 2",
       "url": "https://www.igdb.com/games/defense-grid-2",
@@ -78514,6 +78533,31 @@
       ],
       "base_regions": [
         "USA"
+      ],
+      "has_labelled_base": true
+    },
+    {
+      "canonical_id": 141490,
+      "name": "Drova: Forsaken Kin",
+      "url": "https://www.igdb.com/games/drova-forsaken-kin",
+      "game_type": "main_game",
+      "reference_ids": [
+        141490
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2024-10-18",
+      "release_date_label": "Oct 18, 2024",
+      "catalogued": true,
+      "listings": [
+        "Drova Forsaken Kin"
+      ],
+      "package_regions": [
+        "EUR"
+      ],
+      "base_regions": [
+        "EUR"
       ],
       "has_labelled_base": true
     },
@@ -135242,6 +135286,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 68465,
+      "name": "Legend of Hand",
+      "url": "https://www.igdb.com/games/legend-of-hand",
+      "game_type": "main_game",
+      "reference_ids": [
+        68465
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-18",
+      "release_date_label": "Dec 18, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 68979,
       "name": "Legend of Ixtona",
       "url": "https://www.igdb.com/games/legend-of-ixtona",
@@ -190276,6 +190339,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 143122,
+      "name": "Race Condition",
+      "url": "https://www.igdb.com/games/race-condition",
+      "game_type": "main_game",
+      "reference_ids": [
+        143122
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-18",
+      "release_date_label": "Dec 18, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 227711,
       "name": "Race Journey",
       "url": "https://www.igdb.com/games/race-journey--1",
@@ -198113,6 +198195,25 @@
       ],
       "first_ps4_release": "2018-11-29",
       "release_date_label": "Nov 29, 2018",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 132288,
+      "name": "Rival Stars Horse Racing: Desktop Edition",
+      "url": "https://www.igdb.com/games/rival-stars-horse-racing-desktop-edition",
+      "game_type": "port",
+      "reference_ids": [
+        132288
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-05-11",
+      "release_date_label": "May 11, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -212360,6 +212461,25 @@
       ],
       "first_ps4_release": "2025-02-06",
       "release_date_label": "Feb 06, 2025",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 86826,
+      "name": "Shopping Mall Girl",
+      "url": "https://www.igdb.com/games/shopping-mall-girl",
+      "game_type": "main_game",
+      "reference_ids": [
+        86826
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-04-17",
+      "release_date_label": "Apr 17, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -250913,6 +251033,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 434654,
+      "name": "The Preservation District",
+      "url": "https://www.igdb.com/games/the-preservation-district",
+      "game_type": "main_game",
+      "reference_ids": [
+        434654
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-18",
+      "release_date_label": "Dec 18, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 178791,
       "name": "The Prince of Landis",
       "url": "https://www.igdb.com/games/the-prince-of-landis",
@@ -263580,6 +263719,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 138612,
+      "name": "Tropicalia",
+      "url": "https://www.igdb.com/games/tropicalia",
+      "game_type": "main_game",
+      "reference_ids": [
+        138612
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-01-23",
+      "release_date_label": "Jan 23, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 3211,
       "name": "Tropico 5",
       "url": "https://www.igdb.com/games/tropico-5",
@@ -263714,6 +263872,25 @@
         "USA"
       ],
       "has_labelled_base": true
+    },
+    {
+      "canonical_id": 409300,
+      "name": "Trox",
+      "url": "https://www.igdb.com/games/trox",
+      "game_type": "main_game",
+      "reference_ids": [
+        409300
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-03-20",
+      "release_date_label": "Mar 20, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
     },
     {
       "canonical_id": 129757,
@@ -266247,6 +266424,25 @@
       "package_regions": [
         "USA"
       ],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 283221,
+      "name": "Ultimate Moto Bike Simulator",
+      "url": "https://www.igdb.com/games/ultimate-moto-bike-simulator",
+      "game_type": "main_game",
+      "reference_ids": [
+        283221
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-01-22",
+      "release_date_label": "Jan 22, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
       "base_regions": [],
       "has_labelled_base": false
     },
@@ -291929,26 +292125,6 @@
       ]
     },
     {
-      "canonical_id": 141490,
-      "name": "Drova: Forsaken Kin",
-      "reason": "No PS4/PS VR reference match; platform/conversion review needed",
-      "url": "https://www.igdb.com/games/drova-forsaken-kin",
-      "platforms": [
-        "Xbox Series X|S",
-        "Linux",
-        "Android",
-        "PC (Microsoft Windows)",
-        "iOS",
-        "PlayStation 5",
-        "Mac",
-        "Xbox One",
-        "Nintendo Switch"
-      ],
-      "listings": [
-        "Drova Forsaken Kin"
-      ]
-    },
-    {
       "canonical_id": 45856,
       "name": "Ducati World: Racing Challenge",
       "reason": "No PS4/PS VR reference match; platform/conversion review needed",
@@ -303551,7 +303727,7 @@
       ]
     }
   ],
-  "updated_at": "2026-12-17T03:31:01.315920+00:00",
+  "updated_at": "2026-12-18T03:32:28.350172+00:00",
   "regions": {
     "summary": {
       "links": 45403,
