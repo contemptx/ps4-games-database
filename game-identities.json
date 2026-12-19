@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-18T03:30:49.639496+00:00",
+  "updated_at": "2026-12-19T03:30:31.261361+00:00",
   "source": "IGDB and reviewed source identities",
   "policy": "Count identified game identities once, following explicit IGDB edition version_parent links and reviewed duplicate-ID aliases. Standalone expansions, remakes and remasters remain distinct. Source-reviewed games lacking a reliable IGDB match use explicit local identities. DLC, non-standalone expansions, collections, mods, demos, prototypes, utilities and passive video experiences are separate. Ambiguous source titles are excluded pending confirmation. This is a title identity count, not a download availability or package-content guarantee.",
   "input_sha256": "4c83e269bef189537af4978080779cb6c139361762da276a2c3c04f5c47604a6",
@@ -13627,10 +13627,10 @@
       "status": "identified",
       "igdb_id": 3431,
       "canonical_id": 3431,
-      "canonical_name": "Cyber Tiger",
+      "canonical_name": "CyberTiger",
       "game_type": "main_game",
       "match_method": "Unique normalized IGDB title/alias",
-      "url": "https://www.igdb.com/games/cyber-tiger",
+      "url": "https://www.igdb.com/games/cybertiger",
       "input_igdb_id": null,
       "source_urls": [
         "https://dlpsgame.com/cybertiger-ps4-pkg/"
