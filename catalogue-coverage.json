@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-18",
-  "reference_fetched_at": "2026-12-18T03:32:27.789882+00:00",
+  "as_of": "2026-12-19",
+  "reference_fetched_at": "2026-12-19T03:31:57.952855+00:00",
   "policy": "IGDB reference identities with a PS4 or original PS VR release dated on or before the snapshot date. Main games, standalone expansions, ports, remakes, remasters and expanded games are included. Explicit edition parents and reviewed duplicate-ID aliases count once. DLC, updates, bundles, episodes, seasons, mods and forks are excluded. Future, undated and explicitly unreleased records are excluded; partial dates qualify only after the end of their stated period. This is a third-party reference, not Sony's official total. An unmatched ID is a candidate gap, not proof that a game is missing. Regional variants do not increase the unique-title count.",
   "summary": {
     "catalogue_unique_identities": 5360,
-    "reference_unique_games": 13407,
+    "reference_unique_games": 13414,
     "reference_matches": 4141,
-    "reference_gaps": 9266,
+    "reference_gaps": 9273,
     "matches_with_labelled_base": 3682,
     "local_ps4_or_psvr_reference": 4198,
     "local_without_ps4_reference": 1154,
@@ -14,7 +14,7 @@
     "local_outside_dated_benchmark": 1219,
     "excluded_reference_records": {
       "future_undated_or_unreleased_date": 782,
-      "out_of_scope_type": 5500,
+      "out_of_scope_type": 5502,
       "unreleased_status": 312,
       "unresolved_edition_parent": 12
     }
@@ -38715,6 +38715,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 323702,
+      "name": "Block Jam",
+      "url": "https://www.igdb.com/games/block-jam",
+      "game_type": "main_game",
+      "reference_ids": [
+        323702
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-04",
+      "release_date_label": "Dec 04, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 366653,
       "name": "Block Path",
       "url": "https://www.igdb.com/games/block-path",
@@ -52300,6 +52319,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 401382,
+      "name": "Chess Battle",
+      "url": "https://www.igdb.com/games/chess-battle",
+      "game_type": "main_game",
+      "reference_ids": [
+        401382
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-05-14",
+      "release_date_label": "May 14, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 157156,
       "name": "Chess Brain: Dark Troops",
       "url": "https://www.igdb.com/games/chess-brain-dark-troops",
@@ -58176,6 +58214,25 @@
       ],
       "first_ps4_release": "2023-10-10",
       "release_date_label": "Oct 10, 2023",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 297100,
+      "name": "Cosmic Mirage",
+      "url": "https://www.igdb.com/games/cosmic-mirage",
+      "game_type": "main_game",
+      "reference_ids": [
+        297100
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-05-21",
+      "release_date_label": "May 21, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -139831,6 +139888,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 373650,
+      "name": "LogIQ Boost",
+      "url": "https://www.igdb.com/games/logiq-boost",
+      "game_type": "main_game",
+      "reference_ids": [
+        373650
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-05-02",
+      "release_date_label": "May 02, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 208771,
       "name": "Lollipop Chainsaw RePop",
       "url": "https://www.igdb.com/games/lollipop-chainsaw-repop",
@@ -169019,6 +169095,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 405376,
+      "name": "Office Renovation",
+      "url": "https://www.igdb.com/games/office-renovation",
+      "game_type": "main_game",
+      "reference_ids": [
+        405376
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-06-02",
+      "release_date_label": "Jun 02, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 307638,
       "name": "Offroad Masters: Motocross Races",
       "url": "https://www.igdb.com/games/offroad-masters-motocross-races",
@@ -176595,6 +176690,25 @@
         "USA"
       ],
       "has_labelled_base": true
+    },
+    {
+      "canonical_id": 405899,
+      "name": "Penguin's ArcticDex",
+      "url": "https://www.igdb.com/games/penguins-arcticdex",
+      "game_type": "main_game",
+      "reference_ids": [
+        405899
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-06-05",
+      "release_date_label": "Jun 05, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
     },
     {
       "canonical_id": 304822,
@@ -282903,6 +283017,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 396651,
+      "name": "Xtreme Drift Racing Simulator",
+      "url": "https://www.igdb.com/games/xtreme-drift-racing-simulator",
+      "game_type": "main_game",
+      "reference_ids": [
+        396651
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-03-20",
+      "release_date_label": "Mar 20, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 90974,
       "name": "Xuan Yuan Sword: The Gate of Firmament",
       "url": "https://www.igdb.com/games/xuan-yuan-sword-the-gate-of-firmament",
@@ -290895,19 +291028,6 @@
       ]
     },
     {
-      "canonical_id": 3431,
-      "name": "Cyber Tiger",
-      "reason": "No PS4/PS VR reference match; platform/conversion review needed",
-      "url": "https://www.igdb.com/games/cyber-tiger",
-      "platforms": [
-        "Nintendo 64",
-        "PlayStation"
-      ],
-      "listings": [
-        "Cybertiger"
-      ]
-    },
-    {
       "canonical_id": 43820,
       "name": "Cyberbots: Fullmetal Madness",
       "reason": "No PS4/PS VR reference match; platform/conversion review needed",
@@ -290940,6 +291060,19 @@
       ],
       "listings": [
         "Cyberia"
+      ]
+    },
+    {
+      "canonical_id": 3431,
+      "name": "CyberTiger",
+      "reason": "No PS4/PS VR reference match; platform/conversion review needed",
+      "url": "https://www.igdb.com/games/cybertiger",
+      "platforms": [
+        "Nintendo 64",
+        "PlayStation"
+      ],
+      "listings": [
+        "Cybertiger"
       ]
     },
     {
@@ -303727,7 +303860,7 @@
       ]
     }
   ],
-  "updated_at": "2026-12-18T03:32:28.350172+00:00",
+  "updated_at": "2026-12-19T03:31:58.608451+00:00",
   "regions": {
     "summary": {
       "links": 45403,
