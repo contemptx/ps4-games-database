@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-19",
-  "reference_fetched_at": "2026-12-19T03:31:57.952855+00:00",
+  "as_of": "2026-12-20",
+  "reference_fetched_at": "2026-12-20T03:32:03.889589+00:00",
   "policy": "IGDB reference identities with a PS4 or original PS VR release dated on or before the snapshot date. Main games, standalone expansions, ports, remakes, remasters and expanded games are included. Explicit edition parents and reviewed duplicate-ID aliases count once. DLC, updates, bundles, episodes, seasons, mods and forks are excluded. Future, undated and explicitly unreleased records are excluded; partial dates qualify only after the end of their stated period. This is a third-party reference, not Sony's official total. An unmatched ID is a candidate gap, not proof that a game is missing. Regional variants do not increase the unique-title count.",
   "summary": {
     "catalogue_unique_identities": 5360,
-    "reference_unique_games": 13414,
+    "reference_unique_games": 13415,
     "reference_matches": 4141,
-    "reference_gaps": 9273,
+    "reference_gaps": 9274,
     "matches_with_labelled_base": 3682,
     "local_ps4_or_psvr_reference": 4198,
     "local_without_ps4_reference": 1154,
@@ -14,7 +14,7 @@
     "local_outside_dated_benchmark": 1219,
     "excluded_reference_records": {
       "future_undated_or_unreleased_date": 782,
-      "out_of_scope_type": 5502,
+      "out_of_scope_type": 5503,
       "unreleased_status": 312,
       "unresolved_edition_parent": 12
     }
@@ -167700,6 +167700,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 204057,
+      "name": "Notice Me, Leena-Senpai!",
+      "url": "https://www.igdb.com/games/notice-me-leena-senpai",
+      "game_type": "main_game",
+      "reference_ids": [
+        204057
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2025-10-01",
+      "release_date_label": "Oct 01, 2025",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 138619,
       "name": "Nour: Play with Your Food",
       "url": "https://www.igdb.com/games/nour-play-with-your-food",
@@ -303860,7 +303879,7 @@
       ]
     }
   ],
-  "updated_at": "2026-12-19T03:31:58.608451+00:00",
+  "updated_at": "2026-12-20T03:32:04.435220+00:00",
   "regions": {
     "summary": {
       "links": 45403,
