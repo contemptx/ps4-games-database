@@ -1,20 +1,20 @@
 {
-  "as_of": "2026-12-21",
-  "reference_fetched_at": "2026-12-21T03:35:07.852682+00:00",
+  "as_of": "2026-12-22",
+  "reference_fetched_at": "2026-12-22T03:32:35.272064+00:00",
   "policy": "IGDB reference identities with a PS4 or original PS VR release dated on or before the snapshot date. Main games, standalone expansions, ports, remakes, remasters and expanded games are included. Explicit edition parents and reviewed duplicate-ID aliases count once. DLC, updates, bundles, episodes, seasons, mods and forks are excluded. Future, undated and explicitly unreleased records are excluded; partial dates qualify only after the end of their stated period. This is a third-party reference, not Sony's official total. An unmatched ID is a candidate gap, not proof that a game is missing. Regional variants do not increase the unique-title count.",
   "summary": {
     "catalogue_unique_identities": 5360,
-    "reference_unique_games": 13415,
+    "reference_unique_games": 13416,
     "reference_matches": 4141,
-    "reference_gaps": 9274,
+    "reference_gaps": 9275,
     "matches_with_labelled_base": 3682,
     "local_ps4_or_psvr_reference": 4198,
     "local_without_ps4_reference": 1154,
     "local_identities_without_igdb": 8,
     "local_outside_dated_benchmark": 1219,
     "excluded_reference_records": {
-      "future_undated_or_unreleased_date": 782,
-      "out_of_scope_type": 5503,
+      "future_undated_or_unreleased_date": 783,
+      "out_of_scope_type": 5504,
       "unreleased_status": 312,
       "unresolved_edition_parent": 12
     }
@@ -91540,7 +91540,7 @@
       "canonical_id": 19455,
       "name": "Final Fantasy XII: The Zodiac Age",
       "url": "https://www.igdb.com/games/final-fantasy-xii-the-zodiac-age",
-      "game_type": "expanded_game",
+      "game_type": "remaster",
       "reference_ids": [
         19455,
         136173,
@@ -223802,6 +223802,25 @@
       "has_labelled_base": true
     },
     {
+      "canonical_id": 395210,
+      "name": "Sprunki Hell Towers",
+      "url": "https://www.igdb.com/games/sprunki-hell-towers",
+      "game_type": "main_game",
+      "reference_ids": [
+        395210
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-08-27",
+      "release_date_label": "Aug 27, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 113161,
       "name": "Spuds Unearthed",
       "url": "https://www.igdb.com/games/spuds-unearthed",
@@ -293803,6 +293822,7 @@
         "Xbox",
         "Nintendo GameCube",
         "PC (Microsoft Windows)",
+        "PlayStation Portable",
         "PlayStation 2"
       ],
       "listings": [
@@ -303879,7 +303899,7 @@
       ]
     }
   ],
-  "updated_at": "2026-12-21T03:35:08.583359+00:00",
+  "updated_at": "2026-12-22T03:32:35.911755+00:00",
   "regions": {
     "summary": {
       "links": 45403,
