@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-23",
-  "reference_fetched_at": "2026-12-23T03:33:49.019821+00:00",
+  "as_of": "2026-12-24",
+  "reference_fetched_at": "2026-12-24T03:32:55.776531+00:00",
   "policy": "IGDB reference identities with a PS4 or original PS VR release dated on or before the snapshot date. Main games, standalone expansions, ports, remakes, remasters and expanded games are included. Explicit edition parents and reviewed duplicate-ID aliases count once. DLC, updates, bundles, episodes, seasons, mods and forks are excluded. Future, undated and explicitly unreleased records are excluded; partial dates qualify only after the end of their stated period. This is a third-party reference, not Sony's official total. An unmatched ID is a candidate gap, not proof that a game is missing. Regional variants do not increase the unique-title count.",
   "summary": {
     "catalogue_unique_identities": 5360,
@@ -13,8 +13,8 @@
     "local_identities_without_igdb": 8,
     "local_outside_dated_benchmark": 1219,
     "excluded_reference_records": {
-      "future_undated_or_unreleased_date": 783,
-      "out_of_scope_type": 5504,
+      "future_undated_or_unreleased_date": 784,
+      "out_of_scope_type": 5507,
       "unreleased_status": 312,
       "unresolved_edition_parent": 12
     }
@@ -58848,7 +58848,7 @@
       "canonical_id": 135449,
       "name": "Crash Bandicoot",
       "url": "https://www.igdb.com/games/crash-bandicoot--2",
-      "game_type": "remake",
+      "game_type": "remaster",
       "reference_ids": [
         135449
       ],
@@ -58871,7 +58871,7 @@
       "canonical_id": 135450,
       "name": "Crash Bandicoot 2: Cortex Strikes Back",
       "url": "https://www.igdb.com/games/crash-bandicoot-2-cortex-strikes-back--1",
-      "game_type": "remake",
+      "game_type": "remaster",
       "reference_ids": [
         135450
       ],
@@ -58921,7 +58921,7 @@
       "canonical_id": 135451,
       "name": "Crash Bandicoot: Warped",
       "url": "https://www.igdb.com/games/crash-bandicoot-warped--1",
-      "game_type": "remake",
+      "game_type": "remaster",
       "reference_ids": [
         135451
       ],
@@ -297320,8 +297320,10 @@
       "reason": "No PS4/PS VR reference match; platform/conversion review needed",
       "url": "https://www.igdb.com/games/nuclear-strike",
       "platforms": [
+        "PlayStation 3",
         "PC (Microsoft Windows)",
-        "PlayStation"
+        "PlayStation",
+        "PlayStation Portable"
       ],
       "listings": [
         "Nuclear Strike"
@@ -303937,7 +303939,7 @@
       ]
     }
   ],
-  "updated_at": "2026-12-23T03:33:49.842793+00:00",
+  "updated_at": "2026-12-24T03:32:56.301154+00:00",
   "regions": {
     "summary": {
       "links": 45403,
