@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-24",
-  "reference_fetched_at": "2026-12-24T03:32:55.776531+00:00",
+  "as_of": "2026-12-25",
+  "reference_fetched_at": "2026-12-25T03:33:57.412191+00:00",
   "policy": "IGDB reference identities with a PS4 or original PS VR release dated on or before the snapshot date. Main games, standalone expansions, ports, remakes, remasters and expanded games are included. Explicit edition parents and reviewed duplicate-ID aliases count once. DLC, updates, bundles, episodes, seasons, mods and forks are excluded. Future, undated and explicitly unreleased records are excluded; partial dates qualify only after the end of their stated period. This is a third-party reference, not Sony's official total. An unmatched ID is a candidate gap, not proof that a game is missing. Regional variants do not increase the unique-title count.",
   "summary": {
     "catalogue_unique_identities": 5360,
-    "reference_unique_games": 13418,
+    "reference_unique_games": 13421,
     "reference_matches": 4141,
-    "reference_gaps": 9277,
+    "reference_gaps": 9280,
     "matches_with_labelled_base": 3682,
     "local_ps4_or_psvr_reference": 4198,
     "local_without_ps4_reference": 1154,
@@ -14,7 +14,7 @@
     "local_outside_dated_benchmark": 1219,
     "excluded_reference_records": {
       "future_undated_or_unreleased_date": 784,
-      "out_of_scope_type": 5507,
+      "out_of_scope_type": 5510,
       "unreleased_status": 312,
       "unresolved_edition_parent": 12
     }
@@ -39844,6 +39844,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 422118,
+      "name": "Boarding Denied",
+      "url": "https://www.igdb.com/games/boarding-denied",
+      "game_type": "main_game",
+      "reference_ids": [
+        422118
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-11-20",
+      "release_date_label": "Nov 20, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 256055,
       "name": "Boat Trip",
       "url": "https://www.igdb.com/games/boat-trip",
@@ -56869,6 +56888,25 @@
       ],
       "first_ps4_release": "2026-03-04",
       "release_date_label": "Mar 04, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 431468,
+      "name": "Comunidad de Zombis",
+      "url": "https://www.igdb.com/games/comunidad-de-zombis",
+      "game_type": "main_game",
+      "reference_ids": [
+        431468
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-17",
+      "release_date_label": "Dec 17, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -81652,6 +81690,25 @@
       ],
       "first_ps4_release": "2019-04-03",
       "release_date_label": "Apr 03, 2019",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 411448,
+      "name": "Eden Coil",
+      "url": "https://www.igdb.com/games/eden-coil",
+      "game_type": "main_game",
+      "reference_ids": [
+        411448
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-07-30",
+      "release_date_label": "Jul 30, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -115487,7 +115544,7 @@
         115771
       ],
       "reference_regions": [
-        "WORLD"
+        "EUR"
       ],
       "first_ps4_release": "2017-12-19",
       "release_date_label": "Dec 19, 2017",
@@ -171637,7 +171694,7 @@
         384739
       ],
       "reference_regions": [
-        "WORLD"
+        "USA"
       ],
       "first_ps4_release": "2020-10-23",
       "release_date_label": "Oct 23, 2020",
@@ -303939,7 +303996,7 @@
       ]
     }
   ],
-  "updated_at": "2026-12-24T03:32:56.301154+00:00",
+  "updated_at": "2026-12-25T03:33:58.254108+00:00",
   "regions": {
     "summary": {
       "links": 45403,
