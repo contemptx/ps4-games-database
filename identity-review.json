@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-27T03:32:48.730738+00:00",
+  "updated_at": "2026-12-28T03:35:01.094882+00:00",
   "unresolved": [
+    {
+      "name": "Crash Team Racing",
+      "status": "review",
+      "reason": "Ambiguous title",
+      "candidate_ids": [
+        1192,
+        388117
+      ],
+      "input_igdb_id": null,
+      "source_urls": [
+        "https://dlpsgame.com/crash-team-racing-ps4-pkg/"
+      ]
+    },
     {
       "name": "From Shadows",
       "status": "review",
@@ -4224,6 +4237,24 @@
       "input_igdb_id": null,
       "source_urls": [
         "https://www.superpsx.com/jailbreak-ps4-11-00-simple-guide-for-beginners/"
+      ]
+    },
+    {
+      "name": "Jazzpunk Directorzs Cut",
+      "status": "non_game",
+      "igdb_id": 24415,
+      "canonical_id": 24415,
+      "canonical_name": "Jazzpunk: Director's Cut",
+      "game_type": "update",
+      "match_method": "Reviewed: Reviewed title spelling, subtitle or regional name against the IGDB title/aliases",
+      "url": "https://www.igdb.com/games/jazzpunk-directors-cut",
+      "input_igdb_id": null,
+      "source_urls": [
+        "https://www.superpsx.com/jazzpunk-directorzs-cut-ps4-pkg/"
+      ],
+      "reviewed_at": "2026-09-29",
+      "evidence": [
+        "https://www.superpsx.com/jazzpunk-directorzs-cut-ps4-pkg/"
       ]
     },
     {

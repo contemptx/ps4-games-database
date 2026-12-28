@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-27T03:32:48.730738+00:00",
+  "updated_at": "2026-12-28T03:35:01.094882+00:00",
   "source": "IGDB and reviewed source identities",
   "policy": "Count identified game identities once, following explicit IGDB edition version_parent links and reviewed duplicate-ID aliases. Standalone expansions, remakes and remasters remain distinct. Source-reviewed games lacking a reliable IGDB match use explicit local identities. DLC, non-standalone expansions, collections, mods, demos, prototypes, utilities and passive video experiences are separate. Ambiguous source titles are excluded pending confirmation. This is a title identity count, not a download availability or package-content guarantee.",
   "input_sha256": "4c83e269bef189537af4978080779cb6c139361762da276a2c3c04f5c47604a6",
   "summary": {
     "visible_listings": 6264,
-    "identified_unique_games": 5360,
-    "identified_game_listings": 5966,
-    "unresolved_listings": 15,
-    "non_game_listings": 283,
+    "identified_unique_games": 5358,
+    "identified_game_listings": 5964,
+    "unresolved_listings": 16,
+    "non_game_listings": 284,
     "reviewed_listings": 1007,
     "local_unique_games": 8,
     "edition_listings": 226,
@@ -12573,13 +12573,12 @@
       ]
     },
     "Crash Team Racing": {
-      "status": "identified",
-      "igdb_id": 1192,
-      "canonical_id": 1192,
-      "canonical_name": "Crash Team Racing",
-      "game_type": "main_game",
-      "match_method": "Unique normalized IGDB title/alias",
-      "url": "https://www.igdb.com/games/crash-team-racing",
+      "status": "review",
+      "reason": "Ambiguous title",
+      "candidate_ids": [
+        1192,
+        388117
+      ],
       "input_igdb_id": null,
       "source_urls": [
         "https://dlpsgame.com/crash-team-racing-ps4-pkg/"
@@ -83729,11 +83728,11 @@
       ]
     },
     "Jazzpunk Directorzs Cut": {
-      "status": "identified",
+      "status": "non_game",
       "igdb_id": 24415,
       "canonical_id": 24415,
       "canonical_name": "Jazzpunk: Director's Cut",
-      "game_type": "expanded_game",
+      "game_type": "update",
       "match_method": "Reviewed: Reviewed title spelling, subtitle or regional name against the IGDB title/aliases",
       "url": "https://www.igdb.com/games/jazzpunk-directors-cut",
       "input_igdb_id": null,
