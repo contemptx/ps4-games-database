@@ -1,20 +1,20 @@
 {
-  "as_of": "2026-12-27",
-  "reference_fetched_at": "2026-12-27T03:34:20.448507+00:00",
+  "as_of": "2026-12-28",
+  "reference_fetched_at": "2026-12-28T03:36:37.826422+00:00",
   "policy": "IGDB reference identities with a PS4 or original PS VR release dated on or before the snapshot date. Main games, standalone expansions, ports, remakes, remasters and expanded games are included. Explicit edition parents and reviewed duplicate-ID aliases count once. DLC, updates, bundles, episodes, seasons, mods and forks are excluded. Future, undated and explicitly unreleased records are excluded; partial dates qualify only after the end of their stated period. This is a third-party reference, not Sony's official total. An unmatched ID is a candidate gap, not proof that a game is missing. Regional variants do not increase the unique-title count.",
   "summary": {
-    "catalogue_unique_identities": 5360,
-    "reference_unique_games": 13423,
-    "reference_matches": 4141,
-    "reference_gaps": 9282,
-    "matches_with_labelled_base": 3682,
-    "local_ps4_or_psvr_reference": 4198,
-    "local_without_ps4_reference": 1154,
+    "catalogue_unique_identities": 5358,
+    "reference_unique_games": 13428,
+    "reference_matches": 4140,
+    "reference_gaps": 9288,
+    "matches_with_labelled_base": 3681,
+    "local_ps4_or_psvr_reference": 4197,
+    "local_without_ps4_reference": 1153,
     "local_identities_without_igdb": 8,
-    "local_outside_dated_benchmark": 1219,
+    "local_outside_dated_benchmark": 1218,
     "excluded_reference_records": {
-      "future_undated_or_unreleased_date": 785,
-      "out_of_scope_type": 5512,
+      "future_undated_or_unreleased_date": 784,
+      "out_of_scope_type": 5519,
       "unreleased_status": 313,
       "unresolved_edition_parent": 12
     }
@@ -79233,6 +79233,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 279324,
+      "name": "Dungeon Artifact",
+      "url": "https://www.igdb.com/games/dungeon-artifact",
+      "game_type": "main_game",
+      "reference_ids": [
+        279324
+      ],
+      "reference_regions": [
+        "USA"
+      ],
+      "first_ps4_release": "2026-12-23",
+      "release_date_label": "Dec 23, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 159015,
       "name": "Dungeon Bricker",
       "url": "https://www.igdb.com/games/dungeon-bricker",
@@ -93059,6 +93078,25 @@
       ],
       "first_ps4_release": "2022-10-08",
       "release_date_label": "Oct 08, 2022",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 396104,
+      "name": "Fix & Flip Dream House",
+      "url": "https://www.igdb.com/games/fix-and-flip-dream-house",
+      "game_type": "main_game",
+      "reference_ids": [
+        396104
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-24",
+      "release_date_label": "Dec 24, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -113681,6 +113719,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 438989,
+      "name": "Hero Making Tycoon",
+      "url": "https://www.igdb.com/games/hero-making-tycoon",
+      "game_type": "main_game",
+      "reference_ids": [
+        438989
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-25",
+      "release_date_label": "Dec 25, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 127334,
       "name": "Hero Must Die. Again",
       "url": "https://www.igdb.com/games/hero-must-die-again",
@@ -124982,31 +125039,6 @@
       ],
       "base_regions": [],
       "has_labelled_base": false
-    },
-    {
-      "canonical_id": 24415,
-      "name": "Jazzpunk: Director's Cut",
-      "url": "https://www.igdb.com/games/jazzpunk-directors-cut",
-      "game_type": "expanded_game",
-      "reference_ids": [
-        24415
-      ],
-      "reference_regions": [
-        "WORLD"
-      ],
-      "first_ps4_release": "2016-09-20",
-      "release_date_label": "Sep 20, 2016",
-      "catalogued": true,
-      "listings": [
-        "Jazzpunk Directorzs Cut"
-      ],
-      "package_regions": [
-        "EUR"
-      ],
-      "base_regions": [
-        "EUR"
-      ],
-      "has_labelled_base": true
     },
     {
       "canonical_id": 340526,
@@ -142106,6 +142138,25 @@
         "EUR"
       ],
       "has_labelled_base": true
+    },
+    {
+      "canonical_id": 438650,
+      "name": "Lumi: A Cat in the Mist",
+      "url": "https://www.igdb.com/games/lumi-a-cat-in-the-mist",
+      "game_type": "main_game",
+      "reference_ids": [
+        438650
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-25",
+      "release_date_label": "Dec 25, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
     },
     {
       "canonical_id": 94970,
@@ -161212,6 +161263,25 @@
       ],
       "first_ps4_release": "2023-01-19",
       "release_date_label": "Jan 19, 2023",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 429681,
+      "name": "Napoleon Maiden: Moon, Night and Dreaming Rondo",
+      "url": "https://www.igdb.com/games/napoleon-maiden-moon-night-and-dreaming-rondo",
+      "game_type": "main_game",
+      "reference_ids": [
+        429681
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-26",
+      "release_date_label": "Dec 26, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -274071,6 +274141,25 @@
       "has_labelled_base": true
     },
     {
+      "canonical_id": 199275,
+      "name": "Walter Walnut",
+      "url": "https://www.igdb.com/games/walter-walnut",
+      "game_type": "main_game",
+      "reference_ids": [
+        199275
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-18",
+      "release_date_label": "Dec 18, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 119994,
       "name": "Waltz of the Wizard",
       "url": "https://www.igdb.com/games/waltz-of-the-wizard--1",
@@ -290875,20 +290964,6 @@
       ]
     },
     {
-      "canonical_id": 1192,
-      "name": "Crash Team Racing",
-      "reason": "No PS4/PS VR reference match; platform/conversion review needed",
-      "url": "https://www.igdb.com/games/crash-team-racing",
-      "platforms": [
-        "PlayStation 3",
-        "PlayStation",
-        "PlayStation Portable"
-      ],
-      "listings": [
-        "Crash Team Racing"
-      ]
-    },
-    {
       "canonical_id": 1189,
       "name": "Crash Twinsanity",
       "reason": "No PS4/PS VR reference match; platform/conversion review needed",
@@ -304036,7 +304111,7 @@
       ]
     }
   ],
-  "updated_at": "2026-12-27T03:34:20.963985+00:00",
+  "updated_at": "2026-12-28T03:36:38.484254+00:00",
   "regions": {
     "summary": {
       "links": 45403,
@@ -304058,8 +304133,8 @@
       "EUR": {
         "links": 20713,
         "listings": 2831,
-        "identities": 2649,
-        "base_identities": 2417
+        "identities": 2648,
+        "base_identities": 2416
       },
       "JPN": {
         "links": 1635,
@@ -304077,10 +304152,10 @@
     "note": "Regions are source/filename claims about individual releases, not language or licensing verification. Counts per region overlap; a game or file can have more than one label. Base counts require an explicit base label. Unknown/conflicting regions remain visible and never imply worldwide availability."
   },
   "identity_summary": {
-    "unique": 5360,
-    "matched": 5966,
-    "unresolved": 15,
-    "other": 283,
+    "unique": 5358,
+    "matched": 5964,
+    "unresolved": 16,
+    "other": 284,
     "duplicateListings": 606
   },
   "sony": {
