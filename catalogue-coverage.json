@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-28",
-  "reference_fetched_at": "2026-12-28T03:36:37.826422+00:00",
+  "as_of": "2026-12-29",
+  "reference_fetched_at": "2026-12-29T03:40:45.421848+00:00",
   "policy": "IGDB reference identities with a PS4 or original PS VR release dated on or before the snapshot date. Main games, standalone expansions, ports, remakes, remasters and expanded games are included. Explicit edition parents and reviewed duplicate-ID aliases count once. DLC, updates, bundles, episodes, seasons, mods and forks are excluded. Future, undated and explicitly unreleased records are excluded; partial dates qualify only after the end of their stated period. This is a third-party reference, not Sony's official total. An unmatched ID is a candidate gap, not proof that a game is missing. Regional variants do not increase the unique-title count.",
   "summary": {
     "catalogue_unique_identities": 5358,
-    "reference_unique_games": 13428,
+    "reference_unique_games": 13431,
     "reference_matches": 4140,
-    "reference_gaps": 9288,
+    "reference_gaps": 9291,
     "matches_with_labelled_base": 3681,
     "local_ps4_or_psvr_reference": 4197,
     "local_without_ps4_reference": 1153,
@@ -14,7 +14,7 @@
     "local_outside_dated_benchmark": 1218,
     "excluded_reference_records": {
       "future_undated_or_unreleased_date": 784,
-      "out_of_scope_type": 5519,
+      "out_of_scope_type": 5521,
       "unreleased_status": 313,
       "unresolved_edition_parent": 12
     }
@@ -42390,6 +42390,25 @@
       "has_labelled_base": true
     },
     {
+      "canonical_id": 437283,
+      "name": "Brawlmancer",
+      "url": "https://www.igdb.com/games/brawlmancer",
+      "game_type": "main_game",
+      "reference_ids": [
+        437283
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-18",
+      "release_date_label": "Dec 18, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 27419,
       "name": "Brawlout",
       "url": "https://www.igdb.com/games/brawlout",
@@ -44755,6 +44774,25 @@
       ],
       "first_ps4_release": "2023-04-07",
       "release_date_label": "Apr 07, 2023",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 439198,
+      "name": "Bumble Bloom",
+      "url": "https://www.igdb.com/games/bumble-bloom",
+      "game_type": "main_game",
+      "reference_ids": [
+        439198
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-27",
+      "release_date_label": "Dec 27, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -172004,6 +172042,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 439157,
+      "name": "Orbit Garden",
+      "url": "https://www.igdb.com/games/orbit-garden",
+      "game_type": "main_game",
+      "reference_ids": [
+        439157
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-12",
+      "release_date_label": "Dec 12, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 194457,
       "name": "Orbit.Industries",
       "url": "https://www.igdb.com/games/orbit-dot-industries",
@@ -297934,8 +297991,10 @@
       "reason": "No PS4/PS VR reference match; platform/conversion review needed",
       "url": "https://www.igdb.com/games/peter-pan-in-disneys-return-to-never-land",
       "platforms": [
+        "PlayStation 3",
         "PC (Microsoft Windows)",
-        "PlayStation"
+        "PlayStation",
+        "PlayStation Portable"
       ],
       "listings": [
         "Peter Pan in Disneys Return to Never Land"
@@ -298631,14 +298690,16 @@
     },
     {
       "canonical_id": 72263,
-      "name": "Re-Loaded",
+      "name": "Re-Loaded: The Hardcore Sequel",
       "reason": "No PS4/PS VR reference match; platform/conversion review needed",
-      "url": "https://www.igdb.com/games/re-loaded",
+      "url": "https://www.igdb.com/games/re-loaded-the-hardcore-sequel--1",
       "platforms": [
         "PlayStation 3",
         "PC (Microsoft Windows)",
         "DOS",
-        "PlayStation"
+        "Sega Saturn",
+        "PlayStation",
+        "PlayStation Portable"
       ],
       "listings": [
         "Re Loaded The Hardcore Sequel"
@@ -304111,7 +304172,7 @@
       ]
     }
   ],
-  "updated_at": "2026-12-28T03:36:38.484254+00:00",
+  "updated_at": "2026-12-29T03:40:46.267607+00:00",
   "regions": {
     "summary": {
       "links": 45403,
