@@ -1,6 +1,6 @@
 var gameIdentities = {
   "schema_version": 2,
-  "updated_at": "2026-12-28T03:35:01.094882+00:00",
+  "updated_at": "2026-12-29T03:39:11.329885+00:00",
   "source": "IGDB and reviewed source identities",
   "policy": "Count identified game identities once, following explicit IGDB edition version_parent links and reviewed duplicate-ID aliases. Standalone expansions, remakes and remasters remain distinct. Source-reviewed games lacking a reliable IGDB match use explicit local identities. DLC, non-standalone expansions, collections, mods, demos, prototypes, utilities and passive video experiences are separate. Ambiguous source titles are excluded pending confirmation. This is a title identity count, not a download availability or package-content guarantee.",
   "input_sha256": "4c83e269bef189537af4978080779cb6c139361762da276a2c3c04f5c47604a6",
@@ -47936,10 +47936,10 @@ var gameIdentities = {
       "status": "identified",
       "igdb_id": 72263,
       "canonical_id": 72263,
-      "canonical_name": "Re-Loaded",
+      "canonical_name": "Re-Loaded: The Hardcore Sequel",
       "game_type": "main_game",
       "match_method": "Unique normalized IGDB title/alias",
-      "url": "https://www.igdb.com/games/re-loaded",
+      "url": "https://www.igdb.com/games/re-loaded-the-hardcore-sequel--1",
       "input_igdb_id": null,
       "source_urls": [
         "https://dlpsgame.com/reloaded-the-hardcore-sequel-ps4-pkg/"
