@@ -1,21 +1,21 @@
 {
-  "as_of": "2026-12-29",
-  "reference_fetched_at": "2026-12-29T03:40:45.421848+00:00",
+  "as_of": "2026-12-30",
+  "reference_fetched_at": "2026-12-30T03:34:59.893951+00:00",
   "policy": "IGDB reference identities with a PS4 or original PS VR release dated on or before the snapshot date. Main games, standalone expansions, ports, remakes, remasters and expanded games are included. Explicit edition parents and reviewed duplicate-ID aliases count once. DLC, updates, bundles, episodes, seasons, mods and forks are excluded. Future, undated and explicitly unreleased records are excluded; partial dates qualify only after the end of their stated period. This is a third-party reference, not Sony's official total. An unmatched ID is a candidate gap, not proof that a game is missing. Regional variants do not increase the unique-title count.",
   "summary": {
-    "catalogue_unique_identities": 5358,
-    "reference_unique_games": 13431,
-    "reference_matches": 4140,
-    "reference_gaps": 9291,
-    "matches_with_labelled_base": 3681,
-    "local_ps4_or_psvr_reference": 4197,
+    "catalogue_unique_identities": 5359,
+    "reference_unique_games": 13433,
+    "reference_matches": 4141,
+    "reference_gaps": 9292,
+    "matches_with_labelled_base": 3682,
+    "local_ps4_or_psvr_reference": 4198,
     "local_without_ps4_reference": 1153,
     "local_identities_without_igdb": 8,
     "local_outside_dated_benchmark": 1218,
     "excluded_reference_records": {
       "future_undated_or_unreleased_date": 784,
       "out_of_scope_type": 5521,
-      "unreleased_status": 313,
+      "unreleased_status": 314,
       "unresolved_edition_parent": 12
     }
   },
@@ -84230,6 +84230,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 318732,
+      "name": "Epic Empire",
+      "url": "https://www.igdb.com/games/epic-empire",
+      "game_type": "main_game",
+      "reference_ids": [
+        318732
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2025-04-30",
+      "release_date_label": "Apr 30, 2025",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 55216,
       "name": "Epic Loon",
       "url": "https://www.igdb.com/games/epic-loon",
@@ -125079,6 +125098,31 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 24415,
+      "name": "Jazzpunk: Director's Cut",
+      "url": "https://www.igdb.com/games/jazzpunk-directors-cut",
+      "game_type": "expanded_game",
+      "reference_ids": [
+        24415
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2016-09-20",
+      "release_date_label": "Sep 20, 2016",
+      "catalogued": true,
+      "listings": [
+        "Jazzpunk Directorzs Cut"
+      ],
+      "package_regions": [
+        "EUR"
+      ],
+      "base_regions": [
+        "EUR"
+      ],
+      "has_labelled_base": true
+    },
+    {
       "canonical_id": 340526,
       "name": "JDM Pixel Street Car Racing",
       "url": "https://www.igdb.com/games/jdm-pixel-street-car-racing",
@@ -128463,7 +128507,7 @@
       "canonical_id": 186945,
       "name": "Kansei: The Second Turn HD",
       "url": "https://www.igdb.com/games/kansei-the-second-turn-hd",
-      "game_type": "main_game",
+      "game_type": "port",
       "reference_ids": [
         186945
       ],
@@ -176260,7 +176304,8 @@
       "game_type": "main_game",
       "reference_ids": [
         127254,
-        206675
+        206675,
+        226521
       ],
       "reference_regions": [
         "WORLD"
@@ -304172,7 +304217,7 @@
       ]
     }
   ],
-  "updated_at": "2026-12-29T03:40:46.267607+00:00",
+  "updated_at": "2026-12-30T03:35:00.509543+00:00",
   "regions": {
     "summary": {
       "links": 45403,
@@ -304194,8 +304239,8 @@
       "EUR": {
         "links": 20713,
         "listings": 2831,
-        "identities": 2648,
-        "base_identities": 2416
+        "identities": 2649,
+        "base_identities": 2417
       },
       "JPN": {
         "links": 1635,
@@ -304213,10 +304258,10 @@
     "note": "Regions are source/filename claims about individual releases, not language or licensing verification. Counts per region overlap; a game or file can have more than one label. Base counts require an explicit base label. Unknown/conflicting regions remain visible and never imply worldwide availability."
   },
   "identity_summary": {
-    "unique": 5358,
-    "matched": 5964,
+    "unique": 5359,
+    "matched": 5965,
     "unresolved": 16,
-    "other": 284,
+    "other": 283,
     "duplicateListings": 606
   },
   "sony": {
