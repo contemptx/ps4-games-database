@@ -1,15 +1,15 @@
 var gameIdentities = {
   "schema_version": 2,
-  "updated_at": "2026-12-29T03:39:11.329885+00:00",
+  "updated_at": "2026-12-30T03:33:19.629481+00:00",
   "source": "IGDB and reviewed source identities",
   "policy": "Count identified game identities once, following explicit IGDB edition version_parent links and reviewed duplicate-ID aliases. Standalone expansions, remakes and remasters remain distinct. Source-reviewed games lacking a reliable IGDB match use explicit local identities. DLC, non-standalone expansions, collections, mods, demos, prototypes, utilities and passive video experiences are separate. Ambiguous source titles are excluded pending confirmation. This is a title identity count, not a download availability or package-content guarantee.",
   "input_sha256": "4c83e269bef189537af4978080779cb6c139361762da276a2c3c04f5c47604a6",
   "summary": {
     "visible_listings": 6264,
-    "identified_unique_games": 5358,
-    "identified_game_listings": 5964,
+    "identified_unique_games": 5359,
+    "identified_game_listings": 5965,
     "unresolved_listings": 16,
-    "non_game_listings": 284,
+    "non_game_listings": 283,
     "reviewed_listings": 1007,
     "local_unique_games": 8,
     "edition_listings": 226,
@@ -83728,11 +83728,11 @@ var gameIdentities = {
       ]
     },
     "Jazzpunk Directorzs Cut": {
-      "status": "non_game",
+      "status": "identified",
       "igdb_id": 24415,
       "canonical_id": 24415,
       "canonical_name": "Jazzpunk: Director's Cut",
-      "game_type": "update",
+      "game_type": "expanded_game",
       "match_method": "Reviewed: Reviewed title spelling, subtitle or regional name against the IGDB title/aliases",
       "url": "https://www.igdb.com/games/jazzpunk-directors-cut",
       "input_igdb_id": null,
