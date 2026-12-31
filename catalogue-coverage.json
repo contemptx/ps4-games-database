@@ -1,19 +1,19 @@
 {
-  "as_of": "2026-12-30",
-  "reference_fetched_at": "2026-12-30T03:34:59.893951+00:00",
+  "as_of": "2026-12-31",
+  "reference_fetched_at": "2026-12-31T03:33:51.188363+00:00",
   "policy": "IGDB reference identities with a PS4 or original PS VR release dated on or before the snapshot date. Main games, standalone expansions, ports, remakes, remasters and expanded games are included. Explicit edition parents and reviewed duplicate-ID aliases count once. DLC, updates, bundles, episodes, seasons, mods and forks are excluded. Future, undated and explicitly unreleased records are excluded; partial dates qualify only after the end of their stated period. This is a third-party reference, not Sony's official total. An unmatched ID is a candidate gap, not proof that a game is missing. Regional variants do not increase the unique-title count.",
   "summary": {
     "catalogue_unique_identities": 5359,
-    "reference_unique_games": 13433,
+    "reference_unique_games": 13469,
     "reference_matches": 4141,
-    "reference_gaps": 9292,
+    "reference_gaps": 9328,
     "matches_with_labelled_base": 3682,
     "local_ps4_or_psvr_reference": 4198,
     "local_without_ps4_reference": 1153,
     "local_identities_without_igdb": 8,
     "local_outside_dated_benchmark": 1218,
     "excluded_reference_records": {
-      "future_undated_or_unreleased_date": 784,
+      "future_undated_or_unreleased_date": 761,
       "out_of_scope_type": 5521,
       "unreleased_status": 314,
       "unresolved_edition_parent": 12
@@ -2170,6 +2170,25 @@
         "EUR"
       ],
       "has_labelled_base": true
+    },
+    {
+      "canonical_id": 419355,
+      "name": "80's Disco Brawl",
+      "url": "https://www.igdb.com/games/80-s-disco-brawl",
+      "game_type": "main_game",
+      "reference_ids": [
+        419355
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-31",
+      "release_date_label": "Q4 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
     },
     {
       "canonical_id": 23501,
@@ -18161,7 +18180,7 @@
       "canonical_id": 245714,
       "name": "Arcade Archives: Dig Dug II",
       "url": "https://www.igdb.com/games/arcade-archives-dig-dug-ii",
-      "game_type": "main_game",
+      "game_type": "port",
       "reference_ids": [
         245714
       ],
@@ -32183,6 +32202,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 211088,
+      "name": "Baradroid: A Gay Visual Novel",
+      "url": "https://www.igdb.com/games/baradroid-a-gay-visual-novel",
+      "game_type": "main_game",
+      "reference_ids": [
+        211088
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-31",
+      "release_date_label": "2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 312287,
       "name": "Barbie Project Friendship",
       "url": "https://www.igdb.com/games/barbie-project-friendship",
@@ -33892,6 +33930,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 439874,
+      "name": "Beacon Keeper",
+      "url": "https://www.igdb.com/games/beacon-keeper",
+      "game_type": "main_game",
+      "reference_ids": [
+        439874
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-11-18",
+      "release_date_label": "Nov 18, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 302070,
       "name": "Beaked Buccaneer",
       "url": "https://www.igdb.com/games/beaked-buccaneer",
@@ -34901,6 +34958,25 @@
         "EUR"
       ],
       "has_labelled_base": true
+    },
+    {
+      "canonical_id": 439858,
+      "name": "Beltbound",
+      "url": "https://www.igdb.com/games/beltbound",
+      "game_type": "main_game",
+      "reference_ids": [
+        439858
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-28",
+      "release_date_label": "Dec 28, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
     },
     {
       "canonical_id": 275677,
@@ -44143,6 +44219,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 281275,
+      "name": "Buckshot Roulette",
+      "url": "https://www.igdb.com/games/buckshot-roulette",
+      "game_type": "main_game",
+      "reference_ids": [
+        281275
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-31",
+      "release_date_label": "2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 77187,
       "name": "Bud Spencer & Terence Hill: Slaps and Beans",
       "url": "https://www.igdb.com/games/bud-spencer-and-terence-hill-slaps-and-beans",
@@ -45430,6 +45525,25 @@
         "USA"
       ],
       "has_labelled_base": true
+    },
+    {
+      "canonical_id": 439862,
+      "name": "Burrow Bakery",
+      "url": "https://www.igdb.com/games/burrow-bakery",
+      "game_type": "main_game",
+      "reference_ids": [
+        439862
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-21",
+      "release_date_label": "Dec 21, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
     },
     {
       "canonical_id": 203636,
@@ -47576,6 +47690,25 @@
       ],
       "first_ps4_release": "2018-12-31",
       "release_date_label": "2018",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 391071,
+      "name": "Captain Speedfin",
+      "url": "https://www.igdb.com/games/captain-speedfin",
+      "game_type": "main_game",
+      "reference_ids": [
+        391071
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-31",
+      "release_date_label": "2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -52184,6 +52317,25 @@
       ],
       "first_ps4_release": "2026-03-16",
       "release_date_label": "Mar 16, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 380130,
+      "name": "Cheerleader vs Zombies",
+      "url": "https://www.igdb.com/games/cheerleader-vs-zombies",
+      "game_type": "main_game",
+      "reference_ids": [
+        380130
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-31",
+      "release_date_label": "2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -68983,6 +69135,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 369017,
+      "name": "Delivery Issues",
+      "url": "https://www.igdb.com/games/delivery-issues",
+      "game_type": "main_game",
+      "reference_ids": [
+        369017
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-31",
+      "release_date_label": "2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 380398,
       "name": "Delivery of Us",
       "url": "https://www.igdb.com/games/delivery-of-us",
@@ -70992,6 +71163,25 @@
       "has_labelled_base": true
     },
     {
+      "canonical_id": 439868,
+      "name": "Dew Weaver",
+      "url": "https://www.igdb.com/games/dew-weaver",
+      "game_type": "main_game",
+      "reference_ids": [
+        439868
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-03",
+      "release_date_label": "Dec 03, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 16925,
       "name": "Dex",
       "url": "https://www.igdb.com/games/dex",
@@ -71156,6 +71346,25 @@
       ],
       "first_ps4_release": "2026-05-29",
       "release_date_label": "May 29, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 211497,
+      "name": "Dice Gambit",
+      "url": "https://www.igdb.com/games/dice-gambit",
+      "game_type": "main_game",
+      "reference_ids": [
+        211497
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-31",
+      "release_date_label": "Q4 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -74074,6 +74283,25 @@
       ],
       "first_ps4_release": "2024-04-18",
       "release_date_label": "Apr 18, 2024",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 293622,
+      "name": "Doll Defenders",
+      "url": "https://www.igdb.com/games/doll-defenders",
+      "game_type": "main_game",
+      "reference_ids": [
+        293622
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-31",
+      "release_date_label": "2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -79206,6 +79434,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 375096,
+      "name": "Dumb Ways to Party",
+      "url": "https://www.igdb.com/games/dumb-ways-to-party",
+      "game_type": "main_game",
+      "reference_ids": [
+        375096
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-31",
+      "release_date_label": "2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 180983,
       "name": "Dungeon Adventure",
       "url": "https://www.igdb.com/games/dungeon-adventure--2",
@@ -81611,6 +81858,25 @@
       "has_labelled_base": true
     },
     {
+      "canonical_id": 439870,
+      "name": "Echo Flight",
+      "url": "https://www.igdb.com/games/echo-flight",
+      "game_type": "main_game",
+      "reference_ids": [
+        439870
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-11-27",
+      "release_date_label": "Nov 27, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 166752,
       "name": "EchoBlade",
       "url": "https://www.igdb.com/games/echoblade",
@@ -83779,6 +84045,25 @@
       ],
       "first_ps4_release": "2021-09-03",
       "release_date_label": "Sep 03, 2021",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 157905,
+      "name": "Endlight",
+      "url": "https://www.igdb.com/games/endlight",
+      "game_type": "main_game",
+      "reference_ids": [
+        157905
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-31",
+      "release_date_label": "2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -97100,6 +97385,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 337730,
+      "name": "Frog Legs",
+      "url": "https://www.igdb.com/games/frog-legs",
+      "game_type": "main_game",
+      "reference_ids": [
+        337730
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-31",
+      "release_date_label": "2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 211968,
       "name": "Froggie: A Retro Platformer",
       "url": "https://www.igdb.com/games/froggie-a-retro-platformer",
@@ -99919,6 +100223,25 @@
       ],
       "first_ps4_release": "2021-07-19",
       "release_date_label": "Jul 19, 2021",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 404729,
+      "name": "Garage Mechanic Simulator 2026",
+      "url": "https://www.igdb.com/games/garage-mechanic-simulator-2026",
+      "game_type": "main_game",
+      "reference_ids": [
+        404729
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-31",
+      "release_date_label": "2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -103516,6 +103839,25 @@
       ],
       "first_ps4_release": "2025-07-11",
       "release_date_label": "Jul 11, 2025",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 439872,
+      "name": "Glowjar",
+      "url": "https://www.igdb.com/games/glowjar",
+      "game_type": "main_game",
+      "reference_ids": [
+        439872
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-11-24",
+      "release_date_label": "Nov 24, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -141402,6 +141744,25 @@
       "has_labelled_base": true
     },
     {
+      "canonical_id": 123890,
+      "name": "Lost Viking: Kingdom of Women",
+      "url": "https://www.igdb.com/games/lost-viking-kingdom-of-women",
+      "game_type": "main_game",
+      "reference_ids": [
+        123890
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-31",
+      "release_date_label": "2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 75371,
       "name": "Lost Wing",
       "url": "https://www.igdb.com/games/lost-wing",
@@ -144066,6 +144427,25 @@
       ],
       "first_ps4_release": "2025-08-30",
       "release_date_label": "Aug 30, 2025",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 208563,
+      "name": "Magnetic Bonds",
+      "url": "https://www.igdb.com/games/magnetic-bonds",
+      "game_type": "main_game",
+      "reference_ids": [
+        208563
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-31",
+      "release_date_label": "2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -172630,6 +173010,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 439773,
+      "name": "Otter Tackle",
+      "url": "https://www.igdb.com/games/otter-tackle",
+      "game_type": "main_game",
+      "reference_ids": [
+        439773
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-30",
+      "release_date_label": "Dec 30, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 199736,
       "name": "OTXO",
       "url": "https://www.igdb.com/games/otxo",
@@ -173665,6 +174064,25 @@
       ],
       "first_ps4_release": "2015-09-15",
       "release_date_label": "Sep 15, 2015",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 398995,
+      "name": "Overserved: Food Fighters!",
+      "url": "https://www.igdb.com/games/overserved-food-fighters",
+      "game_type": "main_game",
+      "reference_ids": [
+        398995
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-31",
+      "release_date_label": "Q4 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -175250,6 +175668,25 @@
       ],
       "first_ps4_release": "2024-10-25",
       "release_date_label": "Oct 25, 2024",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 439863,
+      "name": "Paper Plane Post",
+      "url": "https://www.igdb.com/games/paper-plane-post",
+      "game_type": "main_game",
+      "reference_ids": [
+        439863
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-18",
+      "release_date_label": "Dec 18, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -183521,6 +183958,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 439865,
+      "name": "Pond Bloom",
+      "url": "https://www.igdb.com/games/pond-bloom",
+      "game_type": "main_game",
+      "reference_ids": [
+        439865
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-09",
+      "release_date_label": "Dec 09, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 132032,
       "name": "Pong Quest",
       "url": "https://www.igdb.com/games/pong-quest",
@@ -190333,7 +190789,9 @@
       "url": "https://www.igdb.com/games/r-type-tactics-i-and-ii-cosmos",
       "game_type": "main_game",
       "reference_ids": [
-        225776
+        225776,
+        249962,
+        276768
       ],
       "reference_regions": [
         "JPN",
@@ -196276,6 +196734,25 @@
         "USA"
       ],
       "has_labelled_base": true
+    },
+    {
+      "canonical_id": 307430,
+      "name": "Residiuum: Tales of Coral",
+      "url": "https://www.igdb.com/games/residiuum-tales-of-coral",
+      "game_type": "main_game",
+      "reference_ids": [
+        307430
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-31",
+      "release_date_label": "2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
     },
     {
       "canonical_id": 287835,
@@ -214945,6 +215422,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 432154,
+      "name": "Skipper",
+      "url": "https://www.igdb.com/games/skipper--2",
+      "game_type": "main_game",
+      "reference_ids": [
+        432154
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-11-21",
+      "release_date_label": "Nov 21, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 113577,
       "name": "Skorecery",
       "url": "https://www.igdb.com/games/skorecery",
@@ -216017,6 +216513,25 @@
       ],
       "first_ps4_release": "2024-11-14",
       "release_date_label": "Nov 14, 2024",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 375597,
+      "name": "Slam City with Scottie Pippen: Respect Edition",
+      "url": "https://www.igdb.com/games/slam-city-with-scottie-pippen-respect-edition",
+      "game_type": "port",
+      "reference_ids": [
+        375597
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-31",
+      "release_date_label": "2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -217284,6 +217799,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 439866,
+      "name": "Snail Sprint",
+      "url": "https://www.igdb.com/games/snail-sprint",
+      "game_type": "main_game",
+      "reference_ids": [
+        439866
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-06",
+      "release_date_label": "Dec 06, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 326076,
       "name": "Snails vs. Humans",
       "url": "https://www.igdb.com/games/snails-vs-humans",
@@ -218150,6 +218684,25 @@
       ],
       "first_ps4_release": "2025-12-18",
       "release_date_label": "Dec 18, 2025",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 439876,
+      "name": "Snowball Sumo",
+      "url": "https://www.igdb.com/games/snowball-sumo",
+      "game_type": "main_game",
+      "reference_ids": [
+        439876
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-11-15",
+      "release_date_label": "Nov 15, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -229327,6 +229880,25 @@
       ],
       "first_ps4_release": "2024-11-14",
       "release_date_label": "Nov 14, 2024",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 389435,
+      "name": "Stunt Paradise 2",
+      "url": "https://www.igdb.com/games/stunt-paradise-2",
+      "game_type": "main_game",
+      "reference_ids": [
+        389435
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-31",
+      "release_date_label": "Q4 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -253398,6 +253970,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 317158,
+      "name": "The Tag-along Obsession",
+      "url": "https://www.igdb.com/games/the-tag-along-obsession",
+      "game_type": "main_game",
+      "reference_ids": [
+        317158
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-31",
+      "release_date_label": "2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 34039,
       "name": "The TakeOver",
       "url": "https://www.igdb.com/games/the-takeover",
@@ -253437,6 +254028,25 @@
       ],
       "first_ps4_release": "2025-01-21",
       "release_date_label": "Jan 21, 2025",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 294025,
+      "name": "The Tale of Mara & Moa",
+      "url": "https://www.igdb.com/games/the-tale-of-mara-and-moa",
+      "game_type": "main_game",
+      "reference_ids": [
+        294025
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-31",
+      "release_date_label": "2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -256630,6 +257240,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 157093,
+      "name": "Tic-Tac: Twelve O’Clock",
+      "url": "https://www.igdb.com/games/tic-tac-twelve-oclock",
+      "game_type": "main_game",
+      "reference_ids": [
+        157093
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-31",
+      "release_date_label": "2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 267278,
       "name": "Ticket to Ride",
       "url": "https://www.igdb.com/games/ticket-to-ride--1",
@@ -256730,6 +257359,25 @@
         "EUR"
       ],
       "has_labelled_base": true
+    },
+    {
+      "canonical_id": 439860,
+      "name": "Tightrope Tabby",
+      "url": "https://www.igdb.com/games/tightrope-tabby",
+      "game_type": "main_game",
+      "reference_ids": [
+        439860
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-24",
+      "release_date_label": "Dec 24, 2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
     },
     {
       "canonical_id": 300723,
@@ -263191,6 +263839,25 @@
       "has_labelled_base": false
     },
     {
+      "canonical_id": 399910,
+      "name": "Treasures of the Goblin King",
+      "url": "https://www.igdb.com/games/treasures-of-the-goblin-king",
+      "game_type": "main_game",
+      "reference_ids": [
+        399910
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-31",
+      "release_date_label": "2026",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
       "canonical_id": 169673,
       "name": "Treasures of the Roman Empire",
       "url": "https://www.igdb.com/games/treasures-of-the-roman-empire",
@@ -266291,6 +266958,25 @@
       ],
       "first_ps4_release": "2025-05-23",
       "release_date_label": "May 23, 2025",
+      "catalogued": false,
+      "listings": [],
+      "package_regions": [],
+      "base_regions": [],
+      "has_labelled_base": false
+    },
+    {
+      "canonical_id": 439864,
+      "name": "Two-String Kite",
+      "url": "https://www.igdb.com/games/two-string-kite",
+      "game_type": "main_game",
+      "reference_ids": [
+        439864
+      ],
+      "reference_regions": [
+        "WORLD"
+      ],
+      "first_ps4_release": "2026-12-15",
+      "release_date_label": "Dec 15, 2026",
       "catalogued": false,
       "listings": [],
       "package_regions": [],
@@ -304217,7 +304903,7 @@
       ]
     }
   ],
-  "updated_at": "2026-12-30T03:35:00.509543+00:00",
+  "updated_at": "2026-12-31T03:33:52.032986+00:00",
   "regions": {
     "summary": {
       "links": 45403,
