@@ -1,6 +1,6 @@
 var gameIdentities = {
   "schema_version": 2,
-  "updated_at": "2026-12-31T03:32:22.992102+00:00",
+  "updated_at": "2027-01-01T03:33:59.522909+00:00",
   "source": "IGDB and reviewed source identities",
   "policy": "Count identified game identities once, following explicit IGDB edition version_parent links and reviewed duplicate-ID aliases. Standalone expansions, remakes and remasters remain distinct. Source-reviewed games lacking a reliable IGDB match use explicit local identities. DLC, non-standalone expansions, collections, mods, demos, prototypes, utilities and passive video experiences are separate. Ambiguous source titles are excluded pending confirmation. This is a title identity count, not a download availability or package-content guarantee.",
   "input_sha256": "4c83e269bef189537af4978080779cb6c139361762da276a2c3c04f5c47604a6",
@@ -44362,7 +44362,7 @@ var gameIdentities = {
       "status": "identified",
       "igdb_id": 137276,
       "canonical_id": 137276,
-      "canonical_name": "PAW Patrol Mighty Pups: Save Adventure Bay!",
+      "canonical_name": "Paw Patrol Mighty Pups: Save Adventure Bay!",
       "game_type": "main_game",
       "match_method": "Existing unique PS4 title/alias match",
       "url": "https://www.igdb.com/games/paw-patrol-mighty-pups-save-adventure-bay",
